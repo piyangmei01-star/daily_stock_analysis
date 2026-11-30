@@ -1,0 +1,93 @@
+{
+  "run_id": "quality_20261130_180334893993_97f651",
+  "model_version": "v2.0-stage1",
+  "market_env": {
+    "captured_at": "2026-11-30 17:58:37",
+    "hs300_price": 4114.32,
+    "hs300_pct": 1.26,
+    "sh_index_price": 3674.49,
+    "sh_index_pct": 1.89,
+    "kline_integrity": {
+      "ok": 496,
+      "total": 500,
+      "rate": 0.992,
+      "sources": {
+        "eastmoney_kline_fqt1": 43,
+        "sina_kline_day": 453
+      },
+      "adjustments": {
+        "qfq": 43,
+        "none": 453
+      }
+    }
+  },
+  "data_date": "2026-11-30",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-11-30 18:03:38",
+  "picks": [
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "rank": 1,
+      "score": 82.231,
+      "scores": {
+        "fund_score": 75.062,
+        "trend20": 1.34,
+        "profit_g": 30.89,
+        "rev_g": 34.26,
+        "roe": 12.28
+      },
+      "reason": "净利+31%/营收+34%双增，ROE 12.3%；收盘>MA20>MA60多头，20日涨幅1.3%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 18.96,
+      "snapshot": {
+        "price": 18.96,
+        "pct": -0.889,
+        "turnover": 2.775,
+        "vol_ratio": null,
+        "amount": 7084552439.0,
+        "mktcap": 299988909630.0,
+        "profit_g": 30.89,
+        "rev_g": 34.26,
+        "roe": 12.28,
+        "eps": 0.753,
+        "trend20": 1.3362,
+        "fund_score": 75.062,
+        "total": 82.2314
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "rank": 2,
+      "score": 79.881,
+      "scores": {
+        "fund_score": 81.868,
+        "trend20": 7.14,
+        "profit_g": 49.41,
+        "rev_g": 35.95,
+        "roe": 13.09
+      },
+      "reason": "净利+49%/营收+36%双增，ROE 13.1%；收盘>MA20>MA60多头，20日涨幅7.1%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 14.4,
+      "snapshot": {
+        "price": 14.4,
+        "pct": 0.982,
+        "turnover": 1.283,
+        "vol_ratio": null,
+        "amount": 195458839.0,
+        "mktcap": 15293910427.2,
+        "profit_g": 49.41,
+        "rev_g": 35.953,
+        "roe": 13.09,
+        "eps": 0.5545,
+        "trend20": 7.1429,
+        "fund_score": 81.8678,
+        "total": 79.8807
+      },
+      "industry": "其他"
+    }
+  ]
+}

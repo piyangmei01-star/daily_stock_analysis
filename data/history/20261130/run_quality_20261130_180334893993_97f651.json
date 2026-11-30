@@ -1,0 +1,115 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261130_180334893993_97f651",
+  "task": "quality",
+  "run_date": "2026-11-30",
+  "run_time_bj": "2026-11-30 18:03:34",
+  "data_date": "2026-11-30",
+  "data_source": "sina_market_center",
+  "quote_basis": "intraday",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 1253,
+  "counts": {
+    "universe": 1253,
+    "pass1": 1253,
+    "pass2": 500,
+    "pass3": 53
+  },
+  "market_env": {
+    "captured_at": "2026-11-30 17:58:37",
+    "hs300_price": 4114.32,
+    "hs300_pct": 1.26,
+    "sh_index_price": 3674.49,
+    "sh_index_pct": 1.89,
+    "kline_integrity": {
+      "ok": 496,
+      "total": 500,
+      "rate": 0.992,
+      "sources": {
+        "eastmoney_kline_fqt1": 43,
+        "sina_kline_day": 453
+      },
+      "adjustments": {
+        "qfq": 43,
+        "none": 453
+      }
+    }
+  },
+  "picks": [
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "rank": 1,
+      "score": 82.231,
+      "scores": {
+        "fund_score": 75.062,
+        "trend20": 1.34,
+        "profit_g": 30.89,
+        "rev_g": 34.26,
+        "roe": 12.28
+      },
+      "reason": "净利+31%/营收+34%双增，ROE 12.3%；收盘>MA20>MA60多头，20日涨幅1.3%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 18.96,
+      "snapshot": {
+        "price": 18.96,
+        "pct": -0.889,
+        "turnover": 2.775,
+        "vol_ratio": null,
+        "amount": 7084552439.0,
+        "mktcap": 299988909630.0,
+        "profit_g": 30.89,
+        "rev_g": 34.26,
+        "roe": 12.28,
+        "eps": 0.753,
+        "trend20": 1.3362,
+        "fund_score": 75.062,
+        "total": 82.2314
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "rank": 2,
+      "score": 79.881,
+      "scores": {
+        "fund_score": 81.868,
+        "trend20": 7.14,
+        "profit_g": 49.41,
+        "rev_g": 35.95,
+        "roe": 13.09
+      },
+      "reason": "净利+49%/营收+36%双增，ROE 13.1%；收盘>MA20>MA60多头，20日涨幅7.1%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 14.4,
+      "snapshot": {
+        "price": 14.4,
+        "pct": 0.982,
+        "turnover": 1.283,
+        "vol_ratio": null,
+        "amount": 195458839.0,
+        "mktcap": 15293910427.2,
+        "profit_g": 49.41,
+        "rev_g": 35.953,
+        "roe": 13.09,
+        "eps": 0.5545,
+        "trend20": 7.1429,
+        "fund_score": 81.8678,
+        "total": 79.8807
+      },
+      "industry": "其他"
+    }
+  ],
+  "picks_count": 2,
+  "codes": [
+    "300059",
+    "603317"
+  ],
+  "codes_hash": "7c6654e9b400c209b476b36af98f123d71890ea22e640ba361581e9ab847f281",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 -0.14% | 中国金龙 +3.02% | 离岸人民币 -0.02%\n   AI排雷: 未见明显利空：快讯以印度、匈牙利、意大利及公司层面消息为主，无直接冲击A股开盘的宏观或政策事件。\n   情绪定调: 中性\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top2** 11-30 18:03\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n\n1. **东方财富**(300059) 18.96 -0.89% []\n   净利+31% 营收+34% ROE 12.3% | 20日涨1% 市值3000亿\n2. **天味食品**(603317) 14.40 +0.98% []\n   净利+49% 营收+36% ROE 13.1% | 20日涨7% 市值153亿\n\n**📋 自选股表现**\n🔴 中远海控 +0.23%\n🔴 顺鑫农业 +0.36%\n🔴 海洋王 +5.93%\n🔴 南方泵业 +3.56%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "9262bf6e90f9931d06e6411cc51a5238c5bf8574f0d6c25c003e8e616013d78a",
+  "persisted_at": "2026-11-30 18:03:38",
+  "immutable": true
+}
