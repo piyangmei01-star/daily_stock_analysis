@@ -1,0 +1,134 @@
+{
+  "run_id": "momentum_20261130_183352007579_d5363a",
+  "model_version": "v2.0-stage1",
+  "data_date": "2026-11-30",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-11-30 18:33:52",
+  "picks": [
+    {
+      "code": "000798",
+      "name": "中水渔业",
+      "rank": 1,
+      "score": 57.947,
+      "scores": {
+        "vol_ratio": 2.43,
+        "turnover": 18.56,
+        "pct": 5.08
+      },
+      "reason": "量比2.4≥1.5放量，换手18.6%，涨幅+5.08%，成交额5.8亿，PE 38.8",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高换手(>15%)",
+      "close_price": 8.89,
+      "snapshot": {
+        "price": 8.89,
+        "pct": 5.083,
+        "turnover": 18.5646,
+        "vol_ratio": 2.43,
+        "amount": 584569923.0,
+        "mktcap": 3252483949.68,
+        "pe": 38.838,
+        "score": 57.9466
+      },
+      "industry": null
+    },
+    {
+      "code": "600814",
+      "name": "杭州解百",
+      "rank": 2,
+      "score": 56.574,
+      "scores": {
+        "vol_ratio": 1.69,
+        "turnover": 18.61,
+        "pct": 5.46
+      },
+      "reason": "量比1.7≥1.5放量，换手18.6%，涨幅+5.46%，成交额13.4亿，PE 32.4",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高换手(>15%)",
+      "close_price": 10.05,
+      "snapshot": {
+        "price": 10.05,
+        "pct": 5.456,
+        "turnover": 18.6101,
+        "vol_ratio": 1.69,
+        "amount": 1337102898.0,
+        "mktcap": 7387539909.9,
+        "pe": 32.419,
+        "score": 56.5741
+      },
+      "industry": null
+    },
+    {
+      "code": "300346",
+      "name": "南大光电",
+      "rank": 3,
+      "score": 54.485,
+      "scores": {
+        "vol_ratio": 1.5,
+        "turnover": 10.12,
+        "pct": 5.17
+      },
+      "reason": "量比1.5≥1.5放量，换手10.1%，涨幅+5.17%，成交额30.5亿，PE 101.4",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高估值(PE>80)",
+      "close_price": 46.63,
+      "snapshot": {
+        "price": 46.63,
+        "pct": 5.165,
+        "turnover": 10.1162,
+        "vol_ratio": 1.5,
+        "amount": 3051038292.0,
+        "mktcap": 32228646386.89,
+        "pe": 101.37,
+        "score": 54.4852
+      },
+      "industry": null
+    },
+    {
+      "code": "301107",
+      "name": "瑜欣电子",
+      "rank": 4,
+      "score": 53.568,
+      "scores": {
+        "vol_ratio": 2.98,
+        "turnover": 15.26,
+        "pct": 5.45
+      },
+      "reason": "量比3.0≥1.5放量，换手15.3%，涨幅+5.45%，成交额2.8亿，PE 31.6",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高换手(>15%)",
+      "close_price": 23.41,
+      "snapshot": {
+        "price": 23.41,
+        "pct": 5.45,
+        "turnover": 15.2609,
+        "vol_ratio": 2.98,
+        "amount": 278319375.0,
+        "mktcap": 3328639527.08,
+        "pe": 31.635,
+        "score": 53.5677
+      },
+      "industry": null
+    },
+    {
+      "code": "002670",
+      "name": "国盛证券",
+      "rank": 5,
+      "score": 52.395,
+      "scores": {
+        "vol_ratio": 4.94,
+        "turnover": 6.35,
+        "pct": 6.39
+      },
+      "reason": "量比4.9≥1.5放量，换手6.3%，涨幅+6.39%，成交额10.7亿，PE 73.1",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%)",
+      "close_price": 10.32,
+      "snapshot": {
+        "price": 10.32,
+        "pct": 6.392,
+        "turnover": 6.3481,
+        "vol_ratio": 4.94,
+        "amount": 1065566843.0,
+        "mktcap": 19970073618.96,
+        "pe": 73.14,
+        "score": 52.395
+      },
+      "industry": null
+    }
+  ]
+}
