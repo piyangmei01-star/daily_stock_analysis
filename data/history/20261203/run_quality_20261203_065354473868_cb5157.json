@@ -1,0 +1,379 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261203_065354473868_cb5157",
+  "task": "quality",
+  "run_date": "2026-12-03",
+  "run_time_bj": "2026-12-03 06:53:54",
+  "data_date": "2026-12-02",
+  "data_source": "sina_market_center",
+  "quote_basis": "prev_close",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 1232,
+  "counts": {
+    "universe": 1232,
+    "pass1": 1232,
+    "pass2": 500,
+    "pass3": 36
+  },
+  "market_env": {
+    "captured_at": "2026-12-03 06:51:05",
+    "hs300_price": 4076.09,
+    "hs300_pct": -0.15,
+    "sh_index_price": 3667.76,
+    "sh_index_pct": 0.4,
+    "kline_integrity": {
+      "ok": 495,
+      "total": 500,
+      "rate": 0.99,
+      "sources": {
+        "eastmoney_kline_fqt1": 158,
+        "sina_kline_day": 337
+      },
+      "adjustments": {
+        "qfq": 158,
+        "none": 337
+      }
+    }
+  },
+  "picks": [
+    {
+      "code": "300953",
+      "name": "震裕科技",
+      "rank": 1,
+      "score": 86.134,
+      "scores": {
+        "fund_score": 87.599,
+        "trend20": 4.98,
+        "profit_g": 62.95,
+        "rev_g": 60.91,
+        "roe": 13.91
+      },
+      "reason": "净利+63%/营收+61%双增，ROE 13.9%；收盘>MA20>MA60多头，20日涨幅5.0%≤15%；行业分散[电池]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 105.9,
+      "snapshot": {
+        "price": 105.9,
+        "pct": 3.844,
+        "turnover": 5.6581,
+        "vol_ratio": null,
+        "amount": 1042338795.0,
+        "mktcap": 25961692321.8,
+        "profit_g": 62.95,
+        "rev_g": 60.9136,
+        "roe": 13.91,
+        "eps": 2.78,
+        "trend20": 4.9762,
+        "fund_score": 87.5992,
+        "total": 86.1339
+      },
+      "industry": "电池"
+    },
+    {
+      "code": "301510",
+      "name": "固高科技",
+      "rank": 2,
+      "score": 84.995,
+      "scores": {
+        "fund_score": 79.104,
+        "trend20": 1.22,
+        "profit_g": 237.19,
+        "rev_g": 72.73,
+        "roe": 9.93
+      },
+      "reason": "净利+237%/营收+73%双增，ROE 9.9%；收盘>MA20>MA60多头，20日涨幅1.2%≤15%；行业分散[自动化设备]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 28.23,
+      "snapshot": {
+        "price": 28.23,
+        "pct": 1.038,
+        "turnover": 3.1534,
+        "vol_ratio": null,
+        "amount": 338247552.0,
+        "mktcap": 11416857902.4,
+        "profit_g": 237.19,
+        "rev_g": 72.7335,
+        "roe": 9.93,
+        "eps": 0.38,
+        "trend20": 1.2191,
+        "fund_score": 79.1037,
+        "total": 84.9952
+      },
+      "industry": "自动化设备"
+    },
+    {
+      "code": "301606",
+      "name": "绿联科技",
+      "rank": 3,
+      "score": 81.566,
+      "scores": {
+        "fund_score": 90.506,
+        "trend20": 10.51,
+        "profit_g": 50.66,
+        "rev_g": 44.26,
+        "roe": 19.4
+      },
+      "reason": "净利+51%/营收+44%双增，ROE 19.4%；收盘>MA20>MA60多头，20日涨幅10.5%≤15%；行业分散[消费电子]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 62.14,
+      "snapshot": {
+        "price": 62.14,
+        "pct": -1.537,
+        "turnover": 2.441,
+        "vol_ratio": null,
+        "amount": 251110733.0,
+        "mktcap": 25782495344.84,
+        "profit_g": 50.66,
+        "rev_g": 44.264,
+        "roe": 19.4,
+        "eps": 1.6951,
+        "trend20": 10.5104,
+        "fund_score": 90.5056,
+        "total": 81.5665
+      },
+      "industry": "消费电子"
+    },
+    {
+      "code": "002557",
+      "name": "洽洽食品",
+      "rank": 4,
+      "score": 73.199,
+      "scores": {
+        "fund_score": 65.996,
+        "trend20": 4.03,
+        "profit_g": 130.97,
+        "rev_g": 19.11,
+        "roe": 7.44
+      },
+      "reason": "净利+131%/营收+19%双增，ROE 7.4%；收盘>MA20>MA60多头，20日涨幅4.0%≤15%；行业分散[休闲食品]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 20.15,
+      "snapshot": {
+        "price": 20.15,
+        "pct": 1.104,
+        "turnover": 1.5229,
+        "vol_ratio": null,
+        "amount": 154169910.0,
+        "mktcap": 10193017925.35,
+        "profit_g": 130.97,
+        "rev_g": 19.1097,
+        "roe": 7.44,
+        "eps": 0.7689,
+        "trend20": 4.0268,
+        "fund_score": 65.9956,
+        "total": 73.1992
+      },
+      "industry": "休闲食品"
+    },
+    {
+      "code": "600233",
+      "name": "圆通速递",
+      "rank": 5,
+      "score": 72.447,
+      "scores": {
+        "fund_score": 63.596,
+        "trend20": 3.34,
+        "profit_g": 60.94,
+        "rev_g": 7.82,
+        "roe": 12.56
+      },
+      "reason": "净利+61%/营收+8%双增，ROE 12.6%；收盘>MA20>MA60多头，20日涨幅3.3%≤15%；行业分散[物流]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 18.9,
+      "snapshot": {
+        "price": 18.9,
+        "pct": 1.613,
+        "turnover": 0.4289,
+        "vol_ratio": null,
+        "amount": 275146352.0,
+        "mktcap": 64736513188.2,
+        "profit_g": 60.94,
+        "rev_g": 7.8246,
+        "roe": 12.56,
+        "eps": 1.3524,
+        "trend20": 3.3352,
+        "fund_score": 63.5962,
+        "total": 72.4465
+      },
+      "industry": "物流"
+    },
+    {
+      "code": "600499",
+      "name": "科达制造",
+      "rank": 6,
+      "score": 71.78,
+      "scores": {
+        "fund_score": 80.505,
+        "trend20": 13.33,
+        "profit_g": 66.3,
+        "rev_g": 25.55,
+        "roe": 14.41
+      },
+      "reason": "净利+66%/营收+26%双增，ROE 14.4%；收盘>MA20>MA60多头，20日涨幅13.3%≤15%；行业分散[专用设备]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 12.5,
+      "snapshot": {
+        "price": 12.5,
+        "pct": -1.73,
+        "turnover": 0.9974,
+        "vol_ratio": null,
+        "amount": 239393531.0,
+        "mktcap": 23973204887.5,
+        "profit_g": 66.3,
+        "rev_g": 25.5545,
+        "roe": 14.41,
+        "eps": 1.0,
+        "trend20": 13.3273,
+        "fund_score": 80.5049,
+        "total": 71.7797
+      },
+      "industry": "专用设备"
+    },
+    {
+      "code": "603901",
+      "name": "永创智能",
+      "rank": 7,
+      "score": 71.441,
+      "scores": {
+        "fund_score": 56.579,
+        "trend20": 0.29,
+        "profit_g": 74.72,
+        "rev_g": 8.76,
+        "roe": 6.67
+      },
+      "reason": "净利+75%/营收+9%双增，ROE 6.7%；收盘>MA20>MA60多头，20日涨幅0.3%≤15%；行业分散[专用设备]",
+      "risk_tags": "市值偏小(<100亿)",
+      "close_price": 10.46,
+      "snapshot": {
+        "price": 10.46,
+        "pct": 1.258,
+        "turnover": 3.1546,
+        "vol_ratio": null,
+        "amount": 187979540.0,
+        "mktcap": 6032183644.62,
+        "profit_g": 74.72,
+        "rev_g": 8.7621,
+        "roe": 6.67,
+        "eps": 0.41,
+        "trend20": 0.2876,
+        "fund_score": 56.5791,
+        "total": 71.4409
+      },
+      "industry": "专用设备"
+    },
+    {
+      "code": "000100",
+      "name": "TCL科技",
+      "rank": 8,
+      "score": 70.356,
+      "scores": {
+        "fund_score": 59.379,
+        "trend20": 2.78,
+        "profit_g": 68.06,
+        "rev_g": 1.98,
+        "roe": 7.65
+      },
+      "reason": "净利+68%/营收+2%双增，ROE 7.7%；收盘>MA20>MA60多头，20日涨幅2.8%≤15%；行业分散[光学光电子]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 4.81,
+      "snapshot": {
+        "price": 4.81,
+        "pct": 0.0,
+        "turnover": 1.6783,
+        "vol_ratio": null,
+        "amount": 1633638592.0,
+        "mktcap": 105562261686.31,
+        "profit_g": 68.06,
+        "rev_g": 1.9783,
+        "roe": 7.65,
+        "eps": 0.2466,
+        "trend20": 2.7778,
+        "fund_score": 59.3793,
+        "total": 70.3558
+      },
+      "industry": "光学光电子"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "rank": 9,
+      "score": 66.764,
+      "scores": {
+        "fund_score": 55.635,
+        "trend20": 3.77,
+        "profit_g": 34.23,
+        "rev_g": 3.97,
+        "roe": 16.7
+      },
+      "reason": "净利+34%/营收+4%双增，ROE 16.7%；收盘>MA20>MA60多头，20日涨幅3.8%≤15%；行业分散[煤炭开采]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 27.8,
+      "snapshot": {
+        "price": 27.8,
+        "pct": -0.537,
+        "turnover": 0.3033,
+        "vol_ratio": null,
+        "amount": 814170512.0,
+        "mktcap": 269521000000.0,
+        "profit_g": 34.23,
+        "rev_g": 3.966,
+        "roe": 16.7,
+        "eps": 1.76,
+        "trend20": 3.7701,
+        "fund_score": 55.6349,
+        "total": 66.7643
+      },
+      "industry": "煤炭开采"
+    },
+    {
+      "code": "300504",
+      "name": "天邑股份",
+      "rank": 10,
+      "score": 66.699,
+      "scores": {
+        "fund_score": 72.443,
+        "trend20": 13.19,
+        "profit_g": 277.38,
+        "rev_g": 30.4,
+        "roe": 4.53
+      },
+      "reason": "净利+277%/营收+30%双增，ROE 4.5%；收盘>MA20>MA60多头，20日涨幅13.2%≤15%；行业分散[通信设备]",
+      "risk_tags": "20日涨幅偏高(>10%);市值偏小(<100亿)",
+      "close_price": 19.05,
+      "snapshot": {
+        "price": 19.05,
+        "pct": 1.926,
+        "turnover": 8.4475,
+        "vol_ratio": null,
+        "amount": 356172497.0,
+        "mktcap": 5163018249.0,
+        "profit_g": 277.38,
+        "rev_g": 30.4013,
+        "roe": 4.53,
+        "eps": 0.3615,
+        "trend20": 13.1907,
+        "fund_score": 72.4434,
+        "total": 66.699
+      },
+      "industry": "通信设备"
+    }
+  ],
+  "picks_count": 10,
+  "codes": [
+    "300953",
+    "301510",
+    "301606",
+    "002557",
+    "600233",
+    "600499",
+    "603901",
+    "000100",
+    "601225",
+    "300504"
+  ],
+  "codes_hash": "2268f7a65553d3c94b092bd29043f49fd23962a27a998d4958d22e3989fbb917",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 +0.17% | 中国金龙 +0.73% | 离岸人民币 -0.02%\n   AI排雷: 未见明显利空。沙特巨响、特朗普换防长属海外扰动但影响有限；日本2纳米推迟与Rapidus投产对A股半导体影响中性。\n   情绪定调: 中性\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top10** 12-03 06:53\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n\n1. **震裕科技**(300953) 105.90 +3.84% [电池]\n   净利+63% 营收+61% ROE 13.9% | 20日涨5% 市值260亿\n2. **固高科技**(301510) 28.23 +1.04% [自动化设备]\n   净利+237% 营收+73% ROE 9.9% | 20日涨1% 市值114亿\n3. **绿联科技**(301606) 62.14 -1.54% [消费电子]\n   净利+51% 营收+44% ROE 19.4% | 20日涨11% 市值258亿\n4. **洽洽食品**(002557) 20.15 +1.10% [休闲食品]\n   净利+131% 营收+19% ROE 7.4% | 20日涨4% 市值102亿\n5. **圆通速递**(600233) 18.90 +1.61% [物流]\n   净利+61% 营收+8% ROE 12.6% | 20日涨3% 市值647亿\n6. **科达制造**(600499) 12.50 -1.73% [专用设备]\n   净利+66% 营收+26% ROE 14.4% | 20日涨13% 市值240亿\n7. **永创智能**(603901) 10.46 +1.26% [专用设备]\n   净利+75% 营收+9% ROE 6.7% | 20日涨0% 市值60亿\n8. **TCL科技**(000100) 4.81 +0.00% [光学光电子]\n   净利+68% 营收+2% ROE 7.7% | 20日涨3% 市值1056亿\n9. **陕西煤业**(601225) 27.80 -0.54% [煤炭开采]\n   净利+34% 营收+4% ROE 16.7% | 20日涨4% 市值2695亿\n10. **天邑股份**(300504) 19.05 +1.93% [通信设备]\n   净利+277% 营收+30% ROE 4.5% | 20日涨13% 市值52亿\n\n**📋 自选股表现**\n🔴 中远海控 +1.35%\n🔴 金达威 +6.25%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "95cce039520e1465597d2199703e5a131e6b64753843d2ecd8b6642f90ca00ec",
+  "persisted_at": "2026-12-03 06:53:58",
+  "immutable": true
+}
