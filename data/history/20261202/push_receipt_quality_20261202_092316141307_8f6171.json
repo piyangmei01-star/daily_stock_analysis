@@ -1,0 +1,14 @@
+{
+  "schema": "v2_push_receipt/1",
+  "run_id": "quality_20261202_092316141307_8f6171",
+  "run_date": "2026-12-02",
+  "pushed_at": "2026-12-02 09:23:20",
+  "push_ok": true,
+  "push_text_hash": "d71f3ef01711a50fba76e80778465e70058d0c1849a3b0734b1fcbfa3893bbf1",
+  "push_text_bytes": 462,
+  "detail": {
+    "picks": 0,
+    "push_return": "True"
+  },
+  "immutable": true
+}

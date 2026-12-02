@@ -1,0 +1,100 @@
+{
+  "schema": "v2_db_rows/1",
+  "run_date": "2026-12-02",
+  "task": "quality",
+  "run_id": "quality_20261202_092316141307_8f6171",
+  "exported_at": "2026-12-02 09:23:19",
+  "tables": {
+    "screening_runs": [
+      {
+        "run_id": "quality_20261202_092316141307_8f6171",
+        "task": "quality",
+        "run_date": "2026-12-02",
+        "run_time_bj": "2026-12-02 09:23:16",
+        "model_version": "v2.0-stage1",
+        "status": "success",
+        "universe_count": 0,
+        "pass1": 0,
+        "pass2": 0,
+        "pass3": 0,
+        "market_env_json": "{\"captured_at\": \"2026-12-02 09:21:35\", \"hs300_price\": 4082.27, \"hs300_pct\": 0.0, \"sh_index_price\": 3653.22, \"sh_index_pct\": 0.0, \"kline_integrity\": {\"ok\": 0, \"total\": 0, \"rate\": 0.0, \"sources\": {}, \"adjustments\": {}}}",
+        "data_updated_at": "2026-12-02 09:23:16",
+        "error_msg": null,
+        "created_at": "2026-12-02 09:23:16"
+      }
+    ],
+    "picks": [],
+    "candidates": [],
+    "ai_reports": [],
+    "alert_checks": [
+      {
+        "check_id": "20261202_010003295425_5223",
+        "run_date": "2026-12-02",
+        "time_bj": "01:00:03",
+        "in_session": 0,
+        "checked_count": 0,
+        "anomaly_count": 0,
+        "data_ok": 1,
+        "error_msg": "非交易时段跳过",
+        "created_at": "2026-12-02 01:00:03"
+      }
+    ],
+    "alert_events": [],
+    "run_logs": [
+      {
+        "id": 372,
+        "run_date": "2026-12-02",
+        "time_bj": "2026-12-02 01:32:07",
+        "task": "quality",
+        "level": "INFO",
+        "message": "行情快照 source=sina_market_center rows=5223 total=5223 data_date=2026-12-01 basis=prev_close date_source=calendar_inferred fetched_at=2026-12-02 01:32:06 price_basis=unadjusted",
+        "created_at": "2026-12-02 01:32:07"
+      },
+      {
+        "id": 373,
+        "run_date": "2026-12-02",
+        "time_bj": "2026-12-02 01:33:12",
+        "task": "quality",
+        "level": "INFO",
+        "message": "日K完整性 ok=452/453 成功率=99.8% 来源={'eastmoney_kline_fqt1': 280, 'sina_kline_day': 172} 复权口径={'qfq': 280, 'none': 172}",
+        "created_at": "2026-12-02 01:33:12"
+      },
+      {
+        "id": 374,
+        "run_date": "2026-12-02",
+        "time_bj": "2026-12-02 01:33:35",
+        "task": "quality",
+        "level": "INFO",
+        "message": "早间温控红绿灯: 🟡",
+        "created_at": "2026-12-02 01:33:35"
+      },
+      {
+        "id": 384,
+        "run_date": "2026-12-02",
+        "time_bj": "2026-12-02 09:22:56",
+        "task": "quality",
+        "level": "INFO",
+        "message": "行情快照 source=sina_market_center rows=5224 total=5224 data_date=2026-12-01 basis=prev_close date_source=calendar_inferred fetched_at=2026-12-02 09:22:56 price_basis=unadjusted",
+        "created_at": "2026-12-02 09:22:56"
+      },
+      {
+        "id": 385,
+        "run_date": "2026-12-02",
+        "time_bj": "2026-12-02 09:23:16",
+        "task": "quality",
+        "level": "INFO",
+        "message": "日K完整性 ok=0/0 成功率=0.0% 来源={} 复权口径={}",
+        "created_at": "2026-12-02 09:23:16"
+      },
+      {
+        "id": 386,
+        "run_date": "2026-12-02",
+        "time_bj": "2026-12-02 09:23:19",
+        "task": "quality",
+        "level": "INFO",
+        "message": "今日无同时满足业绩+趋势的候选；空名单已归档 run_quality_20261202_092316141307_8f6171.json",
+        "created_at": "2026-12-02 09:23:19"
+      }
+    ]
+  }
+}
