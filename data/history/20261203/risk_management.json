@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-03",
+  "run_id": "quality_20261203_065354473868_cb5157",
+  "enabled": true,
+  "position": {
+    "ok": true,
+    "score": 3,
+    "level": "均衡",
+    "suggested_position_pct": 60,
+    "reasons": [
+      "涨跌家数比偏强",
+      "成交额缩量",
+      "指数站上MA20"
+    ],
+    "factors": {
+      "breadth": 0.666,
+      "turnover": 0.896,
+      "ma": 1.86
+    },
+    "error": null
+  },
+  "stops": [
+    {
+      "ok": true,
+      "code": "300953",
+      "entry_price": 105.9,
+      "stops": {
+        "ok": true,
+        "atr14": 8.296,
+        "atr_pct": 8.19,
+        "atr_stop": 89.31,
+        "struct_stop": 77.87,
+        "hard_floor": 97.43,
+        "suggested_stop": 97.43,
+        "max_loss_pct": 8.0,
+        "basis_close": 101.32,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "震裕科技"
+    },
+    {
+      "ok": true,
+      "code": "301510",
+      "entry_price": 28.23,
+      "stops": {
+        "ok": true,
+        "atr14": 1.702,
+        "atr_pct": 6.16,
+        "atr_stop": 24.83,
+        "struct_stop": 21.92,
+        "hard_floor": 25.97,
+        "suggested_stop": 25.97,
+        "max_loss_pct": 8.0,
+        "basis_close": 27.61,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "固高科技"
+    },
+    {
+      "ok": true,
+      "code": "301606",
+      "entry_price": 62.14,
+      "stops": {
+        "ok": true,
+        "atr14": 3.514,
+        "atr_pct": 5.74,
+        "atr_stop": 55.11,
+        "struct_stop": 53.96,
+        "hard_floor": 57.17,
+        "suggested_stop": 57.17,
+        "max_loss_pct": 8.0,
+        "basis_close": 61.2,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "绿联科技"
+    },
+    {
+      "ok": true,
+      "code": "002557",
+      "entry_price": 20.15,
+      "stops": {
+        "ok": true,
+        "atr14": 0.662,
+        "atr_pct": 3.28,
+        "atr_stop": 18.83,
+        "struct_stop": 18.31,
+        "hard_floor": 18.54,
+        "suggested_stop": 18.83,
+        "max_loss_pct": 6.57,
+        "basis_close": 20.18,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "洽洽食品"
+    },
+    {
+      "ok": true,
+      "code": "600233",
+      "entry_price": 18.9,
+      "stops": {
+        "ok": true,
+        "atr14": 0.581,
+        "atr_pct": 3.11,
+        "atr_stop": 17.74,
+        "struct_stop": 17.19,
+        "hard_floor": 17.39,
+        "suggested_stop": 17.74,
+        "max_loss_pct": 6.15,
+        "basis_close": 18.68,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "圆通速递"
+    },
+    {
+      "ok": true,
+      "code": "600499",
+      "entry_price": 12.5,
+      "stops": {
+        "ok": true,
+        "atr14": 0.519,
+        "atr_pct": 4.14,
+        "atr_stop": 11.46,
+        "struct_stop": 10.99,
+        "hard_floor": 11.5,
+        "suggested_stop": 11.5,
+        "max_loss_pct": 8.0,
+        "basis_close": 12.54,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "科达制造"
+    },
+    {
+      "ok": true,
+      "code": "603901",
+      "entry_price": 10.46,
+      "stops": {
+        "ok": true,
+        "atr14": 0.702,
+        "atr_pct": 6.9,
+        "atr_stop": 9.06,
+        "struct_stop": 8.5,
+        "hard_floor": 9.62,
+        "suggested_stop": 9.62,
+        "max_loss_pct": 8.0,
+        "basis_close": 10.17,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "永创智能"
+    },
+    {
+      "ok": true,
+      "code": "000100",
+      "entry_price": 4.81,
+      "stops": {
+        "ok": true,
+        "atr14": 0.151,
+        "atr_pct": 3.11,
+        "atr_stop": 4.51,
+        "struct_stop": 4.4,
+        "hard_floor": 4.43,
+        "suggested_stop": 4.51,
+        "max_loss_pct": 6.3,
+        "basis_close": 4.87,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "TCL科技"
+    },
+    {
+      "ok": true,
+      "code": "601225",
+      "entry_price": 27.8,
+      "stops": {
+        "ok": true,
+        "atr14": 0.781,
+        "atr_pct": 2.87,
+        "atr_stop": 26.24,
+        "struct_stop": 24.97,
+        "hard_floor": 25.58,
+        "suggested_stop": 26.24,
+        "max_loss_pct": 5.62,
+        "basis_close": 27.22,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "陕西煤业"
+    },
+    {
+      "ok": true,
+      "code": "300504",
+      "entry_price": 19.05,
+      "stops": {
+        "ok": true,
+        "atr14": 1.262,
+        "atr_pct": 6.74,
+        "atr_stop": 16.53,
+        "struct_stop": 13.99,
+        "hard_floor": 17.53,
+        "suggested_stop": 17.53,
+        "max_loss_pct": 8.0,
+        "basis_close": 18.74,
+        "data_date": "2026-12-03",
+        "error": null
+      },
+      "meta": {
+        "ok": true,
+        "source": "sina_kline_day",
+        "adjustment": "none",
+        "kline_data_date": "2026-12-03",
+        "bars_count": 80,
+        "error": null,
+        "budget_exceeded": false
+      },
+      "error": null,
+      "name": "天邑股份"
+    }
+  ]
+}

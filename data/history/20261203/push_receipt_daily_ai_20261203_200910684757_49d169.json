@@ -1,0 +1,16 @@
+{
+  "schema": "v2_push_receipt/1",
+  "run_id": "daily_ai_20261203_200910684757_49d169",
+  "run_date": "2026-12-03",
+  "pushed_at": "2026-12-03 20:09:13",
+  "push_ok": true,
+  "push_text_hash": "06120e67e993ddfcc03590be0da4bf3d5f6f74e430567bfb86e54e532f630df5",
+  "push_text_bytes": 4789,
+  "detail": {
+    "picks": 10,
+    "failed": 0,
+    "source_run_id": "quality_20261203_065354473868_cb5157",
+    "push_return": "True"
+  },
+  "immutable": true
+}

@@ -1,0 +1,52 @@
+{
+  "module": "market_regime",
+  "kind": "evening",
+  "generated_at": "2026-12-03 12:07:03",
+  "indices": {
+    "上证指数": {
+      "label": "上证指数",
+      "close": 3664.02,
+      "ma20": 3606.88,
+      "bias_pct": 1.58,
+      "kline_date": "2026-12-03"
+    },
+    "沪深300": {
+      "label": "沪深300",
+      "close": 4059.93,
+      "ma20": 4015.07,
+      "bias_pct": 1.12,
+      "kline_date": "2026-12-03"
+    }
+  },
+  "breadth": {
+    "adv": 3367,
+    "dec": 1690,
+    "flat": 167,
+    "amount_yuan": 1627865243015.0,
+    "amount_yi": 16279.0,
+    "snapshot_source": "sina_market_center",
+    "data_date": "2026-12-03",
+    "quote_basis": "intraday"
+  },
+  "limits": {
+    "zt": 88,
+    "dt": 15
+  },
+  "turnover": {
+    "ratio": 0.896,
+    "today_yi": 16283.0,
+    "prev_yi": 18183.0,
+    "source": "eastmoney_index_amount"
+  },
+  "classify": {
+    "regime": "shake",
+    "label": "震荡分化",
+    "evidence": [
+      "上证乖离+1.58%",
+      "沪深300乖离+1.12%",
+      "涨跌比0.67",
+      "涨停88/跌停15",
+      "成交额环比0.896"
+    ]
+  }
+}
