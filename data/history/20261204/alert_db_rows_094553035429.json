@@ -1,0 +1,304 @@
+{
+  "schema": "v2_db_rows/1",
+  "run_date": "2026-12-04",
+  "task": "alert",
+  "run_id": "alert_20261204",
+  "exported_at": "2026-12-04 09:45:53",
+  "tables": {
+    "screening_runs": [],
+    "picks": [],
+    "candidates": [],
+    "ai_reports": [],
+    "alert_checks": [
+      {
+        "check_id": "20261204_094552033418_fab9",
+        "run_date": "2026-12-04",
+        "time_bj": "09:45:52",
+        "in_session": 1,
+        "checked_count": 26,
+        "anomaly_count": 8,
+        "data_ok": 1,
+        "error_msg": "2只行情缺失:920418,920725",
+        "created_at": "2026-12-04 09:45:52"
+      }
+    ],
+    "alert_events": [
+      {
+        "event_id": "20261204_094428_000860_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "000860",
+        "name": "顺鑫农业",
+        "event_type": "vol_ratio3",
+        "observed": 3.18,
+        "threshold": 3.0,
+        "price": 11.52,
+        "detail_json": "{\"label\": \"📣 放量(量比3.2)\", \"turnover\": 0.58, \"vol_ratio\": 3.18, \"pct\": -1.54, \"prev_close\": 11.7}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_002724_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "002724",
+        "name": "海洋王",
+        "event_type": "vol_ratio3",
+        "observed": 4.28,
+        "threshold": 3.0,
+        "price": 10.3,
+        "detail_json": "{\"label\": \"📣 放量(量比4.3)\", \"turnover\": 4.88, \"vol_ratio\": 4.28, \"pct\": 3.41, \"prev_close\": 9.96}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_002626_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "002626",
+        "name": "金达威",
+        "event_type": "vol_ratio3",
+        "observed": 3.39,
+        "threshold": 3.0,
+        "price": 15.6,
+        "detail_json": "{\"label\": \"📣 放量(量比3.4)\", \"turnover\": 0.36, \"vol_ratio\": 3.39, \"pct\": 2.36, \"prev_close\": 15.24}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_301314_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "301314",
+        "name": "科瑞思",
+        "event_type": "vol_ratio3",
+        "observed": 7.3,
+        "threshold": 3.0,
+        "price": 42.72,
+        "detail_json": "{\"label\": \"📣 放量(量比7.3)\", \"turnover\": 3.61, \"vol_ratio\": 7.3, \"pct\": -4.13, \"prev_close\": 44.56}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_002242_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "002242",
+        "name": "九阳股份",
+        "event_type": "vol_ratio3",
+        "observed": 3.77,
+        "threshold": 3.0,
+        "price": 35.89,
+        "detail_json": "{\"label\": \"📣 放量(量比3.8)\", \"turnover\": 3.47, \"vol_ratio\": 3.77, \"pct\": -2.97, \"prev_close\": 36.99}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_603687_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "603687",
+        "name": "大胜达",
+        "event_type": "vol_ratio3",
+        "observed": 3.15,
+        "threshold": 3.0,
+        "price": 13.76,
+        "detail_json": "{\"label\": \"📣 放量(量比3.1)\", \"turnover\": 2.39, \"vol_ratio\": 3.15, \"pct\": -2.82, \"prev_close\": 14.16}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_600410_limit_up",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "600410",
+        "name": "华胜天成",
+        "event_type": "limit_up",
+        "observed": 10.0,
+        "threshold": 9.5,
+        "price": 27.5,
+        "detail_json": "{\"label\": \"🚀 涨停/临停\", \"turnover\": 18.13, \"vol_ratio\": 9.42, \"pct\": 10.0, \"prev_close\": 25.0}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_600410_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "600410",
+        "name": "华胜天成",
+        "event_type": "vol_ratio3",
+        "observed": 9.42,
+        "threshold": 3.0,
+        "price": 27.5,
+        "detail_json": "{\"label\": \"📣 放量(量比9.4)\", \"turnover\": 18.13, \"vol_ratio\": 9.42, \"pct\": 10.0, \"prev_close\": 25.0}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      }
+    ],
+    "run_logs": [
+      {
+        "id": 412,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:44:43",
+        "task": "alert",
+        "level": "INFO",
+        "message": "300616 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:44:43"
+      },
+      {
+        "id": 413,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:44:45",
+        "task": "alert",
+        "level": "INFO",
+        "message": "001239 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:44:45"
+      },
+      {
+        "id": 414,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:44:47",
+        "task": "alert",
+        "level": "INFO",
+        "message": "300314 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:44:47"
+      },
+      {
+        "id": 415,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:44:49",
+        "task": "alert",
+        "level": "INFO",
+        "message": "603273 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:44:49"
+      },
+      {
+        "id": 416,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:44:54",
+        "task": "alert",
+        "level": "WARN",
+        "message": "920418 行情获取失败或停牌无数据",
+        "created_at": "2026-12-04 09:44:54"
+      },
+      {
+        "id": 417,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:44:56",
+        "task": "alert",
+        "level": "INFO",
+        "message": "002626 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:44:56"
+      },
+      {
+        "id": 418,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:44:58",
+        "task": "alert",
+        "level": "INFO",
+        "message": "002613 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:44:58"
+      },
+      {
+        "id": 419,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:00",
+        "task": "alert",
+        "level": "INFO",
+        "message": "600736 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:00"
+      },
+      {
+        "id": 420,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:04",
+        "task": "alert",
+        "level": "INFO",
+        "message": "301314 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:04"
+      },
+      {
+        "id": 421,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:14",
+        "task": "alert",
+        "level": "INFO",
+        "message": "002035 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:14"
+      },
+      {
+        "id": 422,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:17",
+        "task": "alert",
+        "level": "INFO",
+        "message": "002248 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:17"
+      },
+      {
+        "id": 423,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:28",
+        "task": "alert",
+        "level": "INFO",
+        "message": "002242 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:28"
+      },
+      {
+        "id": 424,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:30",
+        "task": "alert",
+        "level": "INFO",
+        "message": "603687 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:30"
+      },
+      {
+        "id": 425,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:33",
+        "task": "alert",
+        "level": "WARN",
+        "message": "920725 行情获取失败或停牌无数据",
+        "created_at": "2026-12-04 09:45:33"
+      },
+      {
+        "id": 426,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:47",
+        "task": "alert",
+        "level": "INFO",
+        "message": "002425 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:47"
+      },
+      {
+        "id": 427,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:49",
+        "task": "alert",
+        "level": "INFO",
+        "message": "603135 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:49"
+      },
+      {
+        "id": 428,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:52",
+        "task": "alert",
+        "level": "INFO",
+        "message": "300197 使用备用行情 source=tencent_qt data_date=2026-12-04",
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "id": 429,
+        "run_date": "2026-12-04",
+        "time_bj": "2026-12-04 09:45:53",
+        "task": "alert",
+        "level": "INFO",
+        "message": "检测26只/异常8条/新增事件8条/推送=True/in_session=True",
+        "created_at": "2026-12-04 09:45:53"
+      }
+    ]
+  }
+}

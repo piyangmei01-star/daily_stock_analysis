@@ -1,0 +1,154 @@
+[
+  {
+    "event_id": "20261204_094428_000860_vol_ratio3",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "000860",
+    "name": "顺鑫农业",
+    "event_type": "vol_ratio3",
+    "observed": 3.18,
+    "threshold": 3.0,
+    "price": 11.52,
+    "detail": {
+      "label": "📣 放量(量比3.2)",
+      "turnover": 0.58,
+      "vol_ratio": 3.18,
+      "pct": -1.54,
+      "prev_close": 11.7
+    },
+    "_label": "📣 放量(量比3.2)"
+  },
+  {
+    "event_id": "20261204_094428_002724_vol_ratio3",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "002724",
+    "name": "海洋王",
+    "event_type": "vol_ratio3",
+    "observed": 4.28,
+    "threshold": 3.0,
+    "price": 10.3,
+    "detail": {
+      "label": "📣 放量(量比4.3)",
+      "turnover": 4.88,
+      "vol_ratio": 4.28,
+      "pct": 3.41,
+      "prev_close": 9.96
+    },
+    "_label": "📣 放量(量比4.3)"
+  },
+  {
+    "event_id": "20261204_094428_002626_vol_ratio3",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "002626",
+    "name": "金达威",
+    "event_type": "vol_ratio3",
+    "observed": 3.39,
+    "threshold": 3.0,
+    "price": 15.6,
+    "detail": {
+      "label": "📣 放量(量比3.4)",
+      "turnover": 0.36,
+      "vol_ratio": 3.39,
+      "pct": 2.36,
+      "prev_close": 15.24
+    },
+    "_label": "📣 放量(量比3.4)"
+  },
+  {
+    "event_id": "20261204_094428_301314_vol_ratio3",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "301314",
+    "name": "科瑞思",
+    "event_type": "vol_ratio3",
+    "observed": 7.3,
+    "threshold": 3.0,
+    "price": 42.72,
+    "detail": {
+      "label": "📣 放量(量比7.3)",
+      "turnover": 3.61,
+      "vol_ratio": 7.3,
+      "pct": -4.13,
+      "prev_close": 44.56
+    },
+    "_label": "📣 放量(量比7.3)"
+  },
+  {
+    "event_id": "20261204_094428_002242_vol_ratio3",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "002242",
+    "name": "九阳股份",
+    "event_type": "vol_ratio3",
+    "observed": 3.77,
+    "threshold": 3.0,
+    "price": 35.89,
+    "detail": {
+      "label": "📣 放量(量比3.8)",
+      "turnover": 3.47,
+      "vol_ratio": 3.77,
+      "pct": -2.97,
+      "prev_close": 36.99
+    },
+    "_label": "📣 放量(量比3.8)"
+  },
+  {
+    "event_id": "20261204_094428_603687_vol_ratio3",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "603687",
+    "name": "大胜达",
+    "event_type": "vol_ratio3",
+    "observed": 3.15,
+    "threshold": 3.0,
+    "price": 13.76,
+    "detail": {
+      "label": "📣 放量(量比3.1)",
+      "turnover": 2.39,
+      "vol_ratio": 3.15,
+      "pct": -2.82,
+      "prev_close": 14.16
+    },
+    "_label": "📣 放量(量比3.1)"
+  },
+  {
+    "event_id": "20261204_094428_600410_limit_up",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "600410",
+    "name": "华胜天成",
+    "event_type": "limit_up",
+    "observed": 10.0,
+    "threshold": 9.5,
+    "price": 27.5,
+    "detail": {
+      "label": "🚀 涨停/临停",
+      "turnover": 18.13,
+      "vol_ratio": 9.42,
+      "pct": 10.0,
+      "prev_close": 25.0
+    },
+    "_label": "🚀 涨停/临停"
+  },
+  {
+    "event_id": "20261204_094428_600410_vol_ratio3",
+    "run_date": "2026-12-04",
+    "time_bj": "09:44:28",
+    "code": "600410",
+    "name": "华胜天成",
+    "event_type": "vol_ratio3",
+    "observed": 9.42,
+    "threshold": 3.0,
+    "price": 27.5,
+    "detail": {
+      "label": "📣 放量(量比9.4)",
+      "turnover": 18.13,
+      "vol_ratio": 9.42,
+      "pct": 10.0,
+      "prev_close": 25.0
+    },
+    "_label": "📣 放量(量比9.4)"
+  }
+]
