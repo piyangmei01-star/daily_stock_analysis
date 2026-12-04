@@ -1,0 +1,158 @@
+{
+  "schema": "v2_db_rows/1",
+  "run_date": "2026-12-04",
+  "task": "premarket_data",
+  "run_id": "premarket_data_20261204_100148011558_7b46ed",
+  "exported_at": "2026-12-04 10:01:48",
+  "tables": {
+    "screening_runs": [
+      {
+        "run_id": "premarket_data_20261204_100148011558_7b46ed",
+        "task": "premarket_data",
+        "run_date": "2026-12-04",
+        "run_time_bj": "2026-12-04 10:01:48",
+        "model_version": "v2.0-stage1",
+        "status": "success",
+        "universe_count": 5223,
+        "pass1": null,
+        "pass2": null,
+        "pass3": null,
+        "market_env_json": "{\"expected_data_date\": \"2026-12-04\", \"expected_basis\": \"intraday\", \"source\": \"sina_market_center\", \"data_date\": \"2026-12-04\", \"date_source\": \"calendar_inferred\", \"quote_basis\": \"intraday\", \"universe_total\": 5223, \"rows\": 5223, \"complete\": true, \"fetched_at\": \"2026-12-04 10:01:47\", \"price_basis\": \"unadjusted\", \"amount_unit\": \"CNY\", \"mktcap_unit\": \"CNY\", \"code_rule\": \"6位数字字符串，去市场前缀\", \"board_counts\": {\"00\": 1494, \"30\": 1411, \"60\": 1700, \"68\": 618}, \"missing_field_counts\": {\"price\": 0, \"pct\": 0, \"turnover\": 0, \"vol_ratio\": 5223, \"amount\": 0, \"mktcap\": 0, \"open\": 0, \"high\": 0, \"low\": 0, \"prev_close\": 0, \"pe\": 0}, \"raw_total_including_bj\": 5581, \"excluded_beijing\": 358, \"universe_scope\": \"沪深主板00/60 + 创业板30 + 科创板68（排除北交所）\"}",
+        "data_updated_at": "2026-12-04 10:01:48",
+        "error_msg": null,
+        "created_at": "2026-12-04 10:01:48"
+      }
+    ],
+    "picks": [],
+    "candidates": [],
+    "ai_reports": [],
+    "alert_checks": [
+      {
+        "check_id": "20261204_094552033418_fab9",
+        "run_date": "2026-12-04",
+        "time_bj": "09:45:52",
+        "in_session": 1,
+        "checked_count": 26,
+        "anomaly_count": 8,
+        "data_ok": 1,
+        "error_msg": "2只行情缺失:920418,920725",
+        "created_at": "2026-12-04 09:45:52"
+      }
+    ],
+    "alert_events": [
+      {
+        "event_id": "20261204_094428_000860_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "000860",
+        "name": "顺鑫农业",
+        "event_type": "vol_ratio3",
+        "observed": 3.18,
+        "threshold": 3.0,
+        "price": 11.52,
+        "detail_json": "{\"label\": \"📣 放量(量比3.2)\", \"turnover\": 0.58, \"vol_ratio\": 3.18, \"pct\": -1.54, \"prev_close\": 11.7}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_002724_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "002724",
+        "name": "海洋王",
+        "event_type": "vol_ratio3",
+        "observed": 4.28,
+        "threshold": 3.0,
+        "price": 10.3,
+        "detail_json": "{\"label\": \"📣 放量(量比4.3)\", \"turnover\": 4.88, \"vol_ratio\": 4.28, \"pct\": 3.41, \"prev_close\": 9.96}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_002626_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "002626",
+        "name": "金达威",
+        "event_type": "vol_ratio3",
+        "observed": 3.39,
+        "threshold": 3.0,
+        "price": 15.6,
+        "detail_json": "{\"label\": \"📣 放量(量比3.4)\", \"turnover\": 0.36, \"vol_ratio\": 3.39, \"pct\": 2.36, \"prev_close\": 15.24}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_301314_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "301314",
+        "name": "科瑞思",
+        "event_type": "vol_ratio3",
+        "observed": 7.3,
+        "threshold": 3.0,
+        "price": 42.72,
+        "detail_json": "{\"label\": \"📣 放量(量比7.3)\", \"turnover\": 3.61, \"vol_ratio\": 7.3, \"pct\": -4.13, \"prev_close\": 44.56}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_002242_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "002242",
+        "name": "九阳股份",
+        "event_type": "vol_ratio3",
+        "observed": 3.77,
+        "threshold": 3.0,
+        "price": 35.89,
+        "detail_json": "{\"label\": \"📣 放量(量比3.8)\", \"turnover\": 3.47, \"vol_ratio\": 3.77, \"pct\": -2.97, \"prev_close\": 36.99}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_603687_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "603687",
+        "name": "大胜达",
+        "event_type": "vol_ratio3",
+        "observed": 3.15,
+        "threshold": 3.0,
+        "price": 13.76,
+        "detail_json": "{\"label\": \"📣 放量(量比3.1)\", \"turnover\": 2.39, \"vol_ratio\": 3.15, \"pct\": -2.82, \"prev_close\": 14.16}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_600410_limit_up",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "600410",
+        "name": "华胜天成",
+        "event_type": "limit_up",
+        "observed": 10.0,
+        "threshold": 9.5,
+        "price": 27.5,
+        "detail_json": "{\"label\": \"🚀 涨停/临停\", \"turnover\": 18.13, \"vol_ratio\": 9.42, \"pct\": 10.0, \"prev_close\": 25.0}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      },
+      {
+        "event_id": "20261204_094428_600410_vol_ratio3",
+        "run_date": "2026-12-04",
+        "time_bj": "09:44:28",
+        "code": "600410",
+        "name": "华胜天成",
+        "event_type": "vol_ratio3",
+        "observed": 9.42,
+        "threshold": 3.0,
+        "price": 27.5,
+        "detail_json": "{\"label\": \"📣 放量(量比9.4)\", \"turnover\": 18.13, \"vol_ratio\": 9.42, \"pct\": 10.0, \"prev_close\": 25.0}",
+        "pushed": 1,
+        "created_at": "2026-12-04 09:45:52"
+      }
+    ],
+    "run_logs": []
+  }
+}
