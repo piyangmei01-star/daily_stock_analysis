@@ -1,0 +1,134 @@
+{
+  "run_id": "momentum_20261204_103348290004_e5adfc",
+  "model_version": "v2.0-stage1",
+  "data_date": "2026-12-04",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-12-04 10:33:48",
+  "picks": [
+    {
+      "code": "002246",
+      "name": "北化股份",
+      "rank": 1,
+      "score": 84.279,
+      "scores": {
+        "vol_ratio": 14.24,
+        "turnover": 16.14,
+        "pct": 3.07
+      },
+      "reason": "量比14.2≥1.5放量，换手16.1%，涨幅+3.07%，成交额23.6亿，PE 53.1",
+      "risk_tags": "开盘已涨(追涨属性);高换手(>15%);量比异常放大(>5)",
+      "close_price": 25.5,
+      "snapshot": {
+        "price": 25.5,
+        "pct": 3.072,
+        "turnover": 16.1387,
+        "vol_ratio": 14.24,
+        "amount": 2363590373.0,
+        "mktcap": 14000387247.0,
+        "pe": 53.125,
+        "score": 84.2793
+      },
+      "industry": null
+    },
+    {
+      "code": "603039",
+      "name": "泛微网络",
+      "rank": 2,
+      "score": 70.312,
+      "scores": {
+        "vol_ratio": 8.34,
+        "turnover": 8.82,
+        "pct": 3.58
+      },
+      "reason": "量比8.3≥1.5放量，换手8.8%，涨幅+3.58%，成交额9.9亿，PE 30.7",
+      "risk_tags": "开盘已涨(追涨属性);量比异常放大(>5)",
+      "close_price": 34.99,
+      "snapshot": {
+        "price": 34.99,
+        "pct": 3.582,
+        "turnover": 8.8245,
+        "vol_ratio": 8.34,
+        "amount": 990689905.0,
+        "mktcap": 10764293718.54,
+        "pe": 30.693,
+        "score": 70.3121
+      },
+      "industry": null
+    },
+    {
+      "code": "600571",
+      "name": "信雅达",
+      "rank": 3,
+      "score": 70.163,
+      "scores": {
+        "vol_ratio": 8.35,
+        "turnover": 9.41,
+        "pct": 5.97
+      },
+      "reason": "量比8.3≥1.5放量，换手9.4%，涨幅+5.97%，成交额4.5亿，PE 73.6",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);量比异常放大(>5)",
+      "close_price": 10.3,
+      "snapshot": {
+        "price": 10.3,
+        "pct": 5.967,
+        "turnover": 9.4136,
+        "vol_ratio": 8.35,
+        "amount": 452879484.0,
+        "mktcap": 4803078582.7,
+        "pe": 73.571,
+        "score": 70.1634
+      },
+      "industry": null
+    },
+    {
+      "code": "300130",
+      "name": "新国都",
+      "rank": 4,
+      "score": 69.855,
+      "scores": {
+        "vol_ratio": 8.35,
+        "turnover": 7.42,
+        "pct": 5.62
+      },
+      "reason": "量比8.3≥1.5放量，换手7.4%，涨幅+5.62%，成交额6.1亿，PE 22.0",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);量比异常放大(>5)",
+      "close_price": 18.24,
+      "snapshot": {
+        "price": 18.24,
+        "pct": 5.617,
+        "turnover": 7.4244,
+        "vol_ratio": 8.35,
+        "amount": 608470422.0,
+        "mktcap": 10347651116.16,
+        "pe": 21.976,
+        "score": 69.8549
+      },
+      "industry": null
+    },
+    {
+      "code": "002093",
+      "name": "国脉科技",
+      "rank": 5,
+      "score": 66.281,
+      "scores": {
+        "vol_ratio": 9.74,
+        "turnover": 6.88,
+        "pct": 3.75
+      },
+      "reason": "量比9.7≥1.5放量，换手6.9%，涨幅+3.75%，成交额5.3亿，PE 43.6",
+      "risk_tags": "开盘已涨(追涨属性);量比异常放大(>5)",
+      "close_price": 7.74,
+      "snapshot": {
+        "price": 7.74,
+        "pct": 3.753,
+        "turnover": 6.8818,
+        "vol_ratio": 9.74,
+        "amount": 533347767.0,
+        "mktcap": 7798050000.0,
+        "pe": 43.557,
+        "score": 66.281
+      },
+      "industry": null
+    }
+  ]
+}

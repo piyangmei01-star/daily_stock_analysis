@@ -1,0 +1,13 @@
+{
+  "schema": "v2_push_receipt/1",
+  "run_id": "momentum_20261204_103348290004_e5adfc",
+  "run_date": "2026-12-04",
+  "pushed_at": "2026-12-04 10:33:49",
+  "push_ok": true,
+  "push_text_hash": "f4ad2b0d0ff0bc4b91fe33d5ce1b255a7544e85067547c289ba221039777190f",
+  "push_text_bytes": 2141,
+  "detail": {
+    "picks": 5
+  },
+  "immutable": true
+}
