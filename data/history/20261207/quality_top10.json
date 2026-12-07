@@ -1,0 +1,93 @@
+{
+  "run_id": "quality_20261207_180024476327_9baa01",
+  "model_version": "v2.0-stage1",
+  "market_env": {
+    "captured_at": "2026-12-07 17:57:21",
+    "hs300_price": 3994.11,
+    "hs300_pct": -0.29,
+    "sh_index_price": 3600.62,
+    "sh_index_pct": -0.5,
+    "kline_integrity": {
+      "ok": 366,
+      "total": 368,
+      "rate": 0.9946,
+      "sources": {
+        "eastmoney_kline_fqt1": 346,
+        "sina_kline_day": 20
+      },
+      "adjustments": {
+        "qfq": 346,
+        "none": 20
+      }
+    }
+  },
+  "data_date": "2026-12-07",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-12-07 18:00:28",
+  "picks": [
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "rank": 1,
+      "score": 88.827,
+      "scores": {
+        "fund_score": 95.487,
+        "trend20": 7.06,
+        "profit_g": 65.21,
+        "rev_g": 33.13,
+        "roe": 16.39
+      },
+      "reason": "净利+65%/营收+33%双增，ROE 16.4%；收盘>MA20>MA60多头，20日涨幅7.1%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 84.59,
+      "snapshot": {
+        "price": 84.59,
+        "pct": -0.623,
+        "turnover": 6.5593,
+        "vol_ratio": null,
+        "amount": 2279707516.0,
+        "mktcap": 34374127236.46,
+        "profit_g": 65.21,
+        "rev_g": 33.1253,
+        "roe": 16.39,
+        "eps": 3.0,
+        "trend20": 7.0624,
+        "fund_score": 95.4875,
+        "total": 88.8274
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "301606",
+      "name": "绿联科技",
+      "rank": 2,
+      "score": 86.443,
+      "scores": {
+        "fund_score": 90.908,
+        "trend20": 6.55,
+        "profit_g": 50.66,
+        "rev_g": 44.26,
+        "roe": 19.4
+      },
+      "reason": "净利+51%/营收+44%双增，ROE 19.4%；收盘>MA20>MA60多头，20日涨幅6.6%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 63.4,
+      "snapshot": {
+        "price": 63.4,
+        "pct": 2.655,
+        "turnover": 3.2384,
+        "vol_ratio": null,
+        "amount": 331679788.0,
+        "mktcap": 26305281700.4,
+        "profit_g": 50.66,
+        "rev_g": 44.264,
+        "roe": 19.4,
+        "eps": 1.6951,
+        "trend20": 6.5546,
+        "fund_score": 90.9084,
+        "total": 86.4434
+      },
+      "industry": "其他"
+    }
+  ]
+}

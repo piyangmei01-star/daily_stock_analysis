@@ -1,0 +1,115 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261207_180024476327_9baa01",
+  "task": "quality",
+  "run_date": "2026-12-07",
+  "run_time_bj": "2026-12-07 18:00:24",
+  "data_date": "2026-12-07",
+  "data_source": "sina_market_center",
+  "quote_basis": "intraday",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 746,
+  "counts": {
+    "universe": 746,
+    "pass1": 746,
+    "pass2": 368,
+    "pass3": 81
+  },
+  "market_env": {
+    "captured_at": "2026-12-07 17:57:21",
+    "hs300_price": 3994.11,
+    "hs300_pct": -0.29,
+    "sh_index_price": 3600.62,
+    "sh_index_pct": -0.5,
+    "kline_integrity": {
+      "ok": 366,
+      "total": 368,
+      "rate": 0.9946,
+      "sources": {
+        "eastmoney_kline_fqt1": 346,
+        "sina_kline_day": 20
+      },
+      "adjustments": {
+        "qfq": 346,
+        "none": 20
+      }
+    }
+  },
+  "picks": [
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "rank": 1,
+      "score": 88.827,
+      "scores": {
+        "fund_score": 95.487,
+        "trend20": 7.06,
+        "profit_g": 65.21,
+        "rev_g": 33.13,
+        "roe": 16.39
+      },
+      "reason": "净利+65%/营收+33%双增，ROE 16.4%；收盘>MA20>MA60多头，20日涨幅7.1%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 84.59,
+      "snapshot": {
+        "price": 84.59,
+        "pct": -0.623,
+        "turnover": 6.5593,
+        "vol_ratio": null,
+        "amount": 2279707516.0,
+        "mktcap": 34374127236.46,
+        "profit_g": 65.21,
+        "rev_g": 33.1253,
+        "roe": 16.39,
+        "eps": 3.0,
+        "trend20": 7.0624,
+        "fund_score": 95.4875,
+        "total": 88.8274
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "301606",
+      "name": "绿联科技",
+      "rank": 2,
+      "score": 86.443,
+      "scores": {
+        "fund_score": 90.908,
+        "trend20": 6.55,
+        "profit_g": 50.66,
+        "rev_g": 44.26,
+        "roe": 19.4
+      },
+      "reason": "净利+51%/营收+44%双增，ROE 19.4%；收盘>MA20>MA60多头，20日涨幅6.6%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 63.4,
+      "snapshot": {
+        "price": 63.4,
+        "pct": 2.655,
+        "turnover": 3.2384,
+        "vol_ratio": null,
+        "amount": 331679788.0,
+        "mktcap": 26305281700.4,
+        "profit_g": 50.66,
+        "rev_g": 44.264,
+        "roe": 19.4,
+        "eps": 1.6951,
+        "trend20": 6.5546,
+        "fund_score": 90.9084,
+        "total": 86.4434
+      },
+      "industry": "其他"
+    }
+  ],
+  "picks_count": 2,
+  "codes": [
+    "603236",
+    "301606"
+  ],
+  "codes_hash": "1463a469be1cebb2afd17609929464cdb6e5e19a3bc417750a3f475185edb997",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 +0.07% | 中国金龙 -1.08% | 离岸人民币 +0.02%\n   AI排雷: 英伟达美股盘前跌超3%，或压制A股AI算力链开盘情绪；其余快讯以公司公告和中性宏观数据为主，未见明显宏观利空。 ⚠️\n   情绪定调: 谨慎\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top2** 12-07 18:00\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n\n1. **移远通信**(603236) 84.59 -0.62% []\n   净利+65% 营收+33% ROE 16.4% | 20日涨7% 市值344亿\n2. **绿联科技**(301606) 63.40 +2.65% []\n   净利+51% 营收+44% ROE 19.4% | 20日涨7% 市值263亿\n\n**📋 自选股表现**\n🔴 中远海控 +1.28%\n🔴 顺鑫农业 +5.09%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "d29fce6908cb7d29cd2949368a0f00947629565e03bdb487f2bbfc02e5ef004a",
+  "persisted_at": "2026-12-07 18:00:28",
+  "immutable": true
+}
