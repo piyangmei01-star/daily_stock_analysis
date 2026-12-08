@@ -1,0 +1,134 @@
+{
+  "run_id": "momentum_20261208_202218603631_4d720b",
+  "model_version": "v2.0-stage1",
+  "data_date": "2026-12-08",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-12-08 20:22:18",
+  "picks": [
+    {
+      "code": "600059",
+      "name": "古越龙山",
+      "rank": 1,
+      "score": 53.629,
+      "scores": {
+        "vol_ratio": 3.99,
+        "turnover": 12.62,
+        "pct": 6.83
+      },
+      "reason": "量比4.0≥1.5放量，换手12.6%，涨幅+6.83%，成交额10.4亿，PE 36.9",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%)",
+      "close_price": 9.23,
+      "snapshot": {
+        "price": 9.23,
+        "pct": 6.829,
+        "turnover": 12.6205,
+        "vol_ratio": 3.99,
+        "amount": 1043918001.0,
+        "mktcap": 8413536471.99,
+        "pe": 36.92,
+        "score": 53.6292
+      },
+      "industry": null
+    },
+    {
+      "code": "603610",
+      "name": "麒盛科技",
+      "rank": 2,
+      "score": 53.194,
+      "scores": {
+        "vol_ratio": 5.93,
+        "turnover": 7.74,
+        "pct": 3.13
+      },
+      "reason": "量比5.9≥1.5放量，换手7.7%，涨幅+3.13%，成交额2.7亿，PE 35.2",
+      "risk_tags": "开盘已涨(追涨属性);量比异常放大(>5)",
+      "close_price": 10.22,
+      "snapshot": {
+        "price": 10.22,
+        "pct": 3.128,
+        "turnover": 7.7409,
+        "vol_ratio": 5.93,
+        "amount": 271242197.0,
+        "mktcap": 3607574366.62,
+        "pe": 35.241,
+        "score": 53.1944
+      },
+      "industry": null
+    },
+    {
+      "code": "003010",
+      "name": "若羽臣",
+      "rank": 3,
+      "score": 48.665,
+      "scores": {
+        "vol_ratio": 3.34,
+        "turnover": 9.07,
+        "pct": 5.63
+      },
+      "reason": "量比3.3≥1.5放量，换手9.1%，涨幅+5.63%，成交额6.3亿，PE 49.2",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%)",
+      "close_price": 30.97,
+      "snapshot": {
+        "price": 30.97,
+        "pct": 5.628,
+        "turnover": 9.0715,
+        "vol_ratio": 3.34,
+        "amount": 627592449.0,
+        "mktcap": 9633511971.72,
+        "pe": 49.159,
+        "score": 48.6653
+      },
+      "industry": null
+    },
+    {
+      "code": "601778",
+      "name": "晶科科技",
+      "rank": 4,
+      "score": 46.175,
+      "scores": {
+        "vol_ratio": 3.44,
+        "turnover": 8.53,
+        "pct": 3.38
+      },
+      "reason": "量比3.4≥1.5放量，换手8.5%，涨幅+3.38%，成交额9.6亿，PE 34.0",
+      "risk_tags": "开盘已涨(追涨属性)",
+      "close_price": 3.06,
+      "snapshot": {
+        "price": 3.06,
+        "pct": 3.378,
+        "turnover": 8.53,
+        "vol_ratio": 3.44,
+        "amount": 960141041.0,
+        "mktcap": 11392527097.26,
+        "pe": 34.0,
+        "score": 46.1752
+      },
+      "industry": null
+    },
+    {
+      "code": "603708",
+      "name": "家家悦",
+      "rank": 5,
+      "score": 45.018,
+      "scores": {
+        "vol_ratio": 1.75,
+        "turnover": 12.16,
+        "pct": 4.16
+      },
+      "reason": "量比1.8≥1.5放量，换手12.2%，涨幅+4.16%，成交额8.9亿，PE 36.0",
+      "risk_tags": "开盘已涨(追涨属性)",
+      "close_price": 11.52,
+      "snapshot": {
+        "price": 11.52,
+        "pct": 4.159,
+        "turnover": 12.164,
+        "vol_ratio": 1.75,
+        "amount": 885420056.0,
+        "mktcap": 7132129159.68,
+        "pe": 36.0,
+        "score": 45.0181
+      },
+      "industry": null
+    }
+  ]
+}
