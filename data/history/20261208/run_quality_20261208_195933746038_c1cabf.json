@@ -1,0 +1,379 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261208_195933746038_c1cabf",
+  "task": "quality",
+  "run_date": "2026-12-08",
+  "run_time_bj": "2026-12-08 19:59:33",
+  "data_date": "2026-12-08",
+  "data_source": "sina_market_center",
+  "quote_basis": "intraday",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 1235,
+  "counts": {
+    "universe": 1235,
+    "pass1": 1235,
+    "pass2": 500,
+    "pass3": 58
+  },
+  "market_env": {
+    "captured_at": "2026-12-08 19:56:39",
+    "hs300_price": 4013.84,
+    "hs300_pct": 0.49,
+    "sh_index_price": 3639.59,
+    "sh_index_pct": 1.08,
+    "kline_integrity": {
+      "ok": 496,
+      "total": 500,
+      "rate": 0.992,
+      "sources": {
+        "eastmoney_kline_fqt1": 243,
+        "sina_kline_day": 253
+      },
+      "adjustments": {
+        "qfq": 243,
+        "none": 253
+      }
+    }
+  },
+  "picks": [
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "rank": 1,
+      "score": 89.578,
+      "scores": {
+        "fund_score": 95.487,
+        "trend20": 6.42,
+        "profit_g": 65.21,
+        "rev_g": 33.13,
+        "roe": 16.39
+      },
+      "reason": "净利+65%/营收+33%双增，ROE 16.4%；收盘>MA20>MA60多头，20日涨幅6.4%≤15%；行业分散[通信设备]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 87.37,
+      "snapshot": {
+        "price": 87.37,
+        "pct": 3.286,
+        "turnover": 9.3484,
+        "vol_ratio": null,
+        "amount": 3300815622.0,
+        "mktcap": 35503812467.78,
+        "profit_g": 65.21,
+        "rev_g": 33.1253,
+        "roe": 16.39,
+        "eps": 3.0,
+        "trend20": 6.419,
+        "fund_score": 95.4875,
+        "total": 89.578
+      },
+      "industry": "通信设备"
+    },
+    {
+      "code": "603019",
+      "name": "中科曙光",
+      "rank": 2,
+      "score": 83.816,
+      "scores": {
+        "fund_score": 84.35,
+        "trend20": 5.15,
+        "profit_g": 78.51,
+        "rev_g": 38.75,
+        "roe": 7.48
+      },
+      "reason": "净利+79%/营收+39%双增，ROE 7.5%；收盘>MA20>MA60多头，20日涨幅5.2%≤15%；行业分散[计算机设备]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 82.65,
+      "snapshot": {
+        "price": 82.65,
+        "pct": 1.962,
+        "turnover": 1.7971,
+        "vol_ratio": null,
+        "amount": 2150217657.0,
+        "mktcap": 120856640542.95,
+        "profit_g": 78.51,
+        "rev_g": 38.7549,
+        "roe": 7.48,
+        "eps": 1.179,
+        "trend20": 5.1527,
+        "fund_score": 84.35,
+        "total": 83.816
+      },
+      "industry": "计算机设备"
+    },
+    {
+      "code": "301606",
+      "name": "绿联科技",
+      "rank": 3,
+      "score": 83.115,
+      "scores": {
+        "fund_score": 90.683,
+        "trend20": 9.28,
+        "profit_g": 50.66,
+        "rev_g": 44.26,
+        "roe": 19.4
+      },
+      "reason": "净利+51%/营收+44%双增，ROE 19.4%；收盘>MA20>MA60多头，20日涨幅9.3%≤15%；行业分散[消费电子]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 64.99,
+      "snapshot": {
+        "price": 64.99,
+        "pct": 2.508,
+        "turnover": 2.7025,
+        "vol_ratio": null,
+        "amount": 286509404.0,
+        "mktcap": 26964988291.94,
+        "profit_g": 50.66,
+        "rev_g": 44.264,
+        "roe": 19.4,
+        "eps": 1.6951,
+        "trend20": 9.282,
+        "fund_score": 90.6825,
+        "total": 83.1147
+      },
+      "industry": "消费电子"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "rank": 4,
+      "score": 77.895,
+      "scores": {
+        "fund_score": 67.332,
+        "trend20": 0.75,
+        "profit_g": 38.55,
+        "rev_g": 12.6,
+        "roe": 14.99
+      },
+      "reason": "净利+39%/营收+13%双增，ROE 15.0%；收盘>MA20>MA60多头，20日涨幅0.7%≤15%；行业分散[计算机设备]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 35.09,
+      "snapshot": {
+        "price": 35.09,
+        "pct": 0.429,
+        "turnover": 0.4575,
+        "vol_ratio": null,
+        "amount": 1450693040.0,
+        "mktcap": 321595342689.5,
+        "profit_g": 38.55,
+        "rev_g": 12.6016,
+        "roe": 14.99,
+        "eps": 1.409,
+        "trend20": 0.7465,
+        "fund_score": 67.3323,
+        "total": 77.8951
+      },
+      "industry": "计算机设备"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "rank": 5,
+      "score": 77.889,
+      "scores": {
+        "fund_score": 81.733,
+        "trend20": 8.77,
+        "profit_g": 49.41,
+        "rev_g": 35.95,
+        "roe": 13.09
+      },
+      "reason": "净利+49%/营收+36%双增，ROE 13.1%；收盘>MA20>MA60多头，20日涨幅8.8%≤15%；行业分散[调味发酵品Ⅱ]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 15.0,
+      "snapshot": {
+        "price": 15.0,
+        "pct": 1.695,
+        "turnover": 1.0604,
+        "vol_ratio": null,
+        "amount": 168424204.0,
+        "mktcap": 15931156695.0,
+        "profit_g": 49.41,
+        "rev_g": 35.953,
+        "roe": 13.09,
+        "eps": 0.5545,
+        "trend20": 8.7745,
+        "fund_score": 81.7326,
+        "total": 77.8893
+      },
+      "industry": "调味发酵品Ⅱ"
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "rank": 6,
+      "score": 75.18,
+      "scores": {
+        "fund_score": 69.409,
+        "trend20": 4.23,
+        "profit_g": 60.72,
+        "rev_g": 17.78,
+        "roe": 10.54
+      },
+      "reason": "净利+61%/营收+18%双增，ROE 10.5%；收盘>MA20>MA60多头，20日涨幅4.2%≤15%；行业分散[调味发酵品Ⅱ]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 20.2,
+      "snapshot": {
+        "price": 20.2,
+        "pct": 2.33,
+        "turnover": 1.8381,
+        "vol_ratio": null,
+        "amount": 283767507.0,
+        "mktcap": 15573956590.0,
+        "profit_g": 60.72,
+        "rev_g": 17.7784,
+        "roe": 10.54,
+        "eps": 0.7999,
+        "trend20": 4.2312,
+        "fund_score": 69.4092,
+        "total": 75.1796
+      },
+      "industry": "调味发酵品Ⅱ"
+    },
+    {
+      "code": "000858",
+      "name": "五 粮 液",
+      "rank": 7,
+      "score": 74.312,
+      "scores": {
+        "fund_score": 66.137,
+        "trend20": 3.15,
+        "profit_g": 49.98,
+        "rev_g": 7.25,
+        "roe": 8.09
+      },
+      "reason": "净利+50%/营收+7%双增，ROE 8.1%；收盘>MA20>MA60多头，20日涨幅3.2%≤15%；行业分散[白酒Ⅱ]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 76.59,
+      "snapshot": {
+        "price": 76.59,
+        "pct": -0.325,
+        "turnover": 0.9428,
+        "vol_ratio": null,
+        "amount": 2802366811.0,
+        "mktcap": 297292357102.95,
+        "profit_g": 49.98,
+        "rev_g": 7.2484,
+        "roe": 8.09,
+        "eps": 2.5043,
+        "trend20": 3.1515,
+        "fund_score": 66.1368,
+        "total": 74.3122
+      },
+      "industry": "白酒Ⅱ"
+    },
+    {
+      "code": "301261",
+      "name": "恒工精密",
+      "rank": 8,
+      "score": 73.761,
+      "scores": {
+        "fund_score": 77.291,
+        "trend20": 9.84,
+        "profit_g": 70.9,
+        "rev_g": 43.18,
+        "roe": 8.3
+      },
+      "reason": "净利+71%/营收+43%双增，ROE 8.3%；收盘>MA20>MA60多头，20日涨幅9.8%≤15%；行业分散[通用设备]",
+      "risk_tags": "市值偏小(<100亿)",
+      "close_price": 75.36,
+      "snapshot": {
+        "price": 75.36,
+        "pct": 1.304,
+        "turnover": 4.9088,
+        "vol_ratio": null,
+        "amount": 383154444.0,
+        "mktcap": 7954483349.28,
+        "profit_g": 70.9,
+        "rev_g": 43.1762,
+        "roe": 8.3,
+        "eps": 1.27,
+        "trend20": 9.8382,
+        "fund_score": 77.2908,
+        "total": 73.7611
+      },
+      "industry": "通用设备"
+    },
+    {
+      "code": "600428",
+      "name": "中远海特",
+      "rank": 9,
+      "score": 73.564,
+      "scores": {
+        "fund_score": 85.215,
+        "trend20": 14.42,
+        "profit_g": 96.91,
+        "rev_g": 36.27,
+        "roe": 14.85
+      },
+      "reason": "净利+97%/营收+36%双增，ROE 14.8%；收盘>MA20>MA60多头，20日涨幅14.4%≤15%；行业分散[航运港口]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 11.98,
+      "snapshot": {
+        "price": 11.98,
+        "pct": 3.365,
+        "turnover": 1.0198,
+        "vol_ratio": null,
+        "amount": 330578319.0,
+        "mktcap": 32872166332.1,
+        "profit_g": 96.91,
+        "rev_g": 36.2692,
+        "roe": 14.85,
+        "eps": 0.954,
+        "trend20": 14.4222,
+        "fund_score": 85.2154,
+        "total": 73.5642
+      },
+      "industry": "航运港口"
+    },
+    {
+      "code": "600499",
+      "name": "科达制造",
+      "rank": 10,
+      "score": 71.789,
+      "scores": {
+        "fund_score": 80.867,
+        "trend20": 13.52,
+        "profit_g": 66.3,
+        "rev_g": 25.55,
+        "roe": 14.41
+      },
+      "reason": "净利+66%/营收+26%双增，ROE 14.4%；收盘>MA20>MA60多头，20日涨幅13.5%≤15%；行业分散[专用设备]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 12.93,
+      "snapshot": {
+        "price": 12.93,
+        "pct": -0.691,
+        "turnover": 1.2594,
+        "vol_ratio": null,
+        "amount": 311804899.0,
+        "mktcap": 24797883135.63,
+        "profit_g": 66.3,
+        "rev_g": 25.5545,
+        "roe": 14.41,
+        "eps": 1.0,
+        "trend20": 13.5206,
+        "fund_score": 80.8669,
+        "total": 71.7894
+      },
+      "industry": "专用设备"
+    }
+  ],
+  "picks_count": 10,
+  "codes": [
+    "603236",
+    "603019",
+    "301606",
+    "002415",
+    "603317",
+    "600872",
+    "000858",
+    "301261",
+    "600428",
+    "600499"
+  ],
+  "codes_hash": "a749cce5f86615f6214f7f2fa8eb9745bbecbd00dbab3a5cff6f41e39fc1f255",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 -0.06% | 中国金龙 +1.15% | 离岸人民币 +0.10%\n   AI排雷: 未见明显利空：快讯多为公司公告及海外市场信息，无直接冲击A股开盘的宏观利空。\n   情绪定调: 中性\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top10** 12-08 19:59\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n\n1. **移远通信**(603236) 87.37 +3.29% [通信设备]\n   净利+65% 营收+33% ROE 16.4% | 20日涨6% 市值355亿\n2. **中科曙光**(603019) 82.65 +1.96% [计算机设备]\n   净利+79% 营收+39% ROE 7.5% | 20日涨5% 市值1209亿\n3. **绿联科技**(301606) 64.99 +2.51% [消费电子]\n   净利+51% 营收+44% ROE 19.4% | 20日涨9% 市值270亿\n4. **海康威视**(002415) 35.09 +0.43% [计算机设备]\n   净利+39% 营收+13% ROE 15.0% | 20日涨1% 市值3216亿\n5. **天味食品**(603317) 15.00 +1.70% [调味发酵品Ⅱ]\n   净利+49% 营收+36% ROE 13.1% | 20日涨9% 市值159亿\n6. **中炬高新**(600872) 20.20 +2.33% [调味发酵品Ⅱ]\n   净利+61% 营收+18% ROE 10.5% | 20日涨4% 市值156亿\n7. **五 粮 液**(000858) 76.59 -0.33% [白酒Ⅱ]\n   净利+50% 营收+7% ROE 8.1% | 20日涨3% 市值2973亿\n8. **恒工精密**(301261) 75.36 +1.30% [通用设备]\n   净利+71% 营收+43% ROE 8.3% | 20日涨10% 市值80亿\n9. **中远海特**(600428) 11.98 +3.37% [航运港口]\n   净利+97% 营收+36% ROE 14.8% | 20日涨14% 市值329亿\n10. **科达制造**(600499) 12.93 -0.69% [专用设备]\n   净利+66% 营收+26% ROE 14.4% | 20日涨14% 市值248亿\n\n**📋 自选股表现**\n🟢 中远海控 -0.11%\n🔴 金达威 +1.65%\n🔴 海洋王 +2.48%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "d9aef895d0fce11b67b3a26d85e3412f5d43f66856b01bc618fa3b6bc1b4937f",
+  "persisted_at": "2026-12-08 19:59:36",
+  "immutable": true
+}
