@@ -1,0 +1,70 @@
+{
+  "schema": "v2_db_rows/1",
+  "run_date": "2026-12-08",
+  "task": "quality",
+  "run_id": "quality_20261208_092248044065_237bd8",
+  "exported_at": "2026-12-08 09:22:52",
+  "tables": {
+    "screening_runs": [
+      {
+        "run_id": "quality_20261208_092248044065_237bd8",
+        "task": "quality",
+        "run_date": "2026-12-08",
+        "run_time_bj": "2026-12-08 09:22:48",
+        "model_version": "v2.0-stage1",
+        "status": "success",
+        "universe_count": 0,
+        "pass1": 0,
+        "pass2": 0,
+        "pass3": 0,
+        "market_env_json": "{\"captured_at\": \"2026-12-08 09:21:37\", \"hs300_price\": 3994.09, \"hs300_pct\": 0.0, \"kline_integrity\": {\"ok\": 0, \"total\": 0, \"rate\": 0.0, \"sources\": {}, \"adjustments\": {}}}",
+        "data_updated_at": "2026-12-08 09:22:48",
+        "error_msg": null,
+        "created_at": "2026-12-08 09:22:48"
+      }
+    ],
+    "picks": [],
+    "candidates": [],
+    "ai_reports": [],
+    "alert_checks": [],
+    "alert_events": [],
+    "run_logs": [
+      {
+        "id": 466,
+        "run_date": "2026-12-08",
+        "time_bj": "2026-12-08 09:21:42",
+        "task": "quality",
+        "level": "WARN",
+        "message": "市场环境指数获取失败 1.000001: Expecting value: line 1 column 1 (char 0)",
+        "created_at": "2026-12-08 09:21:42"
+      },
+      {
+        "id": 470,
+        "run_date": "2026-12-08",
+        "time_bj": "2026-12-08 09:22:27",
+        "task": "quality",
+        "level": "INFO",
+        "message": "行情快照 source=sina_market_center rows=5224 total=5224 data_date=2026-12-07 basis=prev_close date_source=calendar_inferred fetched_at=2026-12-08 09:22:26 price_basis=unadjusted",
+        "created_at": "2026-12-08 09:22:27"
+      },
+      {
+        "id": 471,
+        "run_date": "2026-12-08",
+        "time_bj": "2026-12-08 09:22:48",
+        "task": "quality",
+        "level": "INFO",
+        "message": "日K完整性 ok=0/0 成功率=0.0% 来源={} 复权口径={}",
+        "created_at": "2026-12-08 09:22:48"
+      },
+      {
+        "id": 472,
+        "run_date": "2026-12-08",
+        "time_bj": "2026-12-08 09:22:52",
+        "task": "quality",
+        "level": "INFO",
+        "message": "今日无同时满足业绩+趋势的候选；空名单已归档 run_quality_20261208_092248044065_237bd8.json",
+        "created_at": "2026-12-08 09:22:52"
+      }
+    ]
+  }
+}

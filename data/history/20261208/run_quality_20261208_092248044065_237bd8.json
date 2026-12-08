@@ -1,0 +1,39 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261208_092248044065_237bd8",
+  "task": "quality",
+  "run_date": "2026-12-08",
+  "run_time_bj": "2026-12-08 09:22:48",
+  "data_date": "2026-12-07",
+  "data_source": "sina_market_center",
+  "quote_basis": "prev_close",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 0,
+  "counts": {
+    "universe": 0,
+    "pass1": 0,
+    "pass2": 0,
+    "pass3": 0
+  },
+  "market_env": {
+    "captured_at": "2026-12-08 09:21:37",
+    "hs300_price": 3994.09,
+    "hs300_pct": 0.0,
+    "kline_integrity": {
+      "ok": 0,
+      "total": 0,
+      "rate": 0.0,
+      "sources": {},
+      "adjustments": {}
+    }
+  },
+  "picks": [],
+  "picks_count": 0,
+  "codes": [],
+  "codes_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 -0.06% | 中国金龙 +1.15% | 离岸人民币 -0.02%\n   AI排雷: 央行公开市场净回笼1190亿元，流动性边际收紧；英伟达董事会遭股东起诉，或扰动AI算力链情绪。\n   情绪定调: 中性偏谨慎，港股开盘平稳，A股情绪未见明显冲击。\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n今日无同时满足「业绩质量+趋势多头」的候选，建议观望。",
+  "push_text_hash": "9897aa54bb4900e7d0ca964a9e43c2dbc865d6de447a33c9325d87d9f7e66ccc",
+  "persisted_at": "2026-12-08 09:22:51",
+  "immutable": true
+}
