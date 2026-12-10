@@ -1,0 +1,134 @@
+{
+  "run_id": "momentum_20261210_235851479835_a814af",
+  "model_version": "v2.0-stage1",
+  "data_date": "2026-12-10",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-12-10 23:58:51",
+  "picks": [
+    {
+      "code": "002119",
+      "name": "康强电子",
+      "rank": 1,
+      "score": 59.609,
+      "scores": {
+        "vol_ratio": 2.2,
+        "turnover": 19.6,
+        "pct": 5.89
+      },
+      "reason": "量比2.2≥1.5放量，换手19.6%，涨幅+5.89%，成交额15.4亿，PE 67.2",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高换手(>15%)",
+      "close_price": 20.84,
+      "snapshot": {
+        "price": 20.84,
+        "pct": 5.894,
+        "turnover": 19.6039,
+        "vol_ratio": 2.2,
+        "amount": 1536108108.0,
+        "mktcap": 7820918560.0,
+        "pe": 67.226,
+        "score": 59.6094
+      },
+      "industry": null
+    },
+    {
+      "code": "600933",
+      "name": "爱柯迪",
+      "rank": 2,
+      "score": 52.962,
+      "scores": {
+        "vol_ratio": 3.74,
+        "turnover": 7.14,
+        "pct": 5.01
+      },
+      "reason": "量比3.7≥1.5放量，换手7.1%，涨幅+5.01%，成交额10.8亿，PE 13.1",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%)",
+      "close_price": 15.5,
+      "snapshot": {
+        "price": 15.5,
+        "pct": 5.014,
+        "turnover": 7.1439,
+        "vol_ratio": 3.74,
+        "amount": 1077543340.0,
+        "mktcap": 15964401839.5,
+        "pe": 13.136,
+        "score": 52.9616
+      },
+      "industry": null
+    },
+    {
+      "code": "300617",
+      "name": "安靠智电",
+      "rank": 3,
+      "score": 52.716,
+      "scores": {
+        "vol_ratio": 4.27,
+        "turnover": 13.42,
+        "pct": 7.01
+      },
+      "reason": "量比4.3≥1.5放量，换手13.4%，涨幅+7.01%，成交额5.3亿，PE 62.7",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%)",
+      "close_price": 28.09,
+      "snapshot": {
+        "price": 28.09,
+        "pct": 7.01,
+        "turnover": 13.4197,
+        "vol_ratio": 4.27,
+        "amount": 526347004.0,
+        "mktcap": 4654728281.76,
+        "pe": 62.743,
+        "score": 52.7163
+      },
+      "industry": null
+    },
+    {
+      "code": "300300",
+      "name": "海峡创新",
+      "rank": 4,
+      "score": 48.861,
+      "scores": {
+        "vol_ratio": 1.67,
+        "turnover": 20.41,
+        "pct": 2.33
+      },
+      "reason": "量比1.7≥1.5放量，换手20.4%，涨幅+2.33%，成交额12.4亿，PE 43.9",
+      "risk_tags": "开盘已涨(追涨属性);高换手(>15%)",
+      "close_price": 9.22,
+      "snapshot": {
+        "price": 9.22,
+        "pct": 2.331,
+        "turnover": 20.4148,
+        "vol_ratio": 1.67,
+        "amount": 1237374858.0,
+        "mktcap": 6148329911.64,
+        "pe": 43.905,
+        "score": 48.8609
+      },
+      "industry": null
+    },
+    {
+      "code": "000905",
+      "name": "厦门港务",
+      "rank": 5,
+      "score": 48.227,
+      "scores": {
+        "vol_ratio": 3.46,
+        "turnover": 7.45,
+        "pct": 5.2
+      },
+      "reason": "量比3.5≥1.5放量，换手7.4%，涨幅+5.20%，成交额4.8亿，PE 32.1",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%)",
+      "close_price": 8.9,
+      "snapshot": {
+        "price": 8.9,
+        "pct": 5.201,
+        "turnover": 7.4478,
+        "vol_ratio": 3.46,
+        "amount": 484172361.0,
+        "mktcap": 13726540425.7,
+        "pe": 32.095,
+        "score": 48.2266
+      },
+      "industry": null
+    }
+  ]
+}
