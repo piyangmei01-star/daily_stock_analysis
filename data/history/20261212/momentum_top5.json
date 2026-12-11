@@ -1,0 +1,134 @@
+{
+  "run_id": "momentum_20261212_010720176090_54a3fb",
+  "model_version": "v2.0-stage1",
+  "data_date": "2026-12-11",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-12-12 01:07:20",
+  "picks": [
+    {
+      "code": "603890",
+      "name": "春秋电子",
+      "rank": 1,
+      "score": 73.406,
+      "scores": {
+        "vol_ratio": 5.9,
+        "turnover": 18.74,
+        "pct": 6.34
+      },
+      "reason": "量比5.9≥1.5放量，换手18.7%，涨幅+6.34%，成交额11.7亿，PE 19.7",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高换手(>15%);量比异常放大(>5)",
+      "close_price": 12.58,
+      "snapshot": {
+        "price": 12.58,
+        "pct": 6.34,
+        "turnover": 18.7365,
+        "vol_ratio": 5.9,
+        "amount": 1169153617.0,
+        "mktcap": 6340524651.44,
+        "pe": 19.656,
+        "score": 73.4064
+      },
+      "industry": null
+    },
+    {
+      "code": "301599",
+      "name": "理奇智能",
+      "rank": 2,
+      "score": 58.208,
+      "scores": {
+        "vol_ratio": 3.93,
+        "turnover": 15.28,
+        "pct": 5.43
+      },
+      "reason": "量比3.9≥1.5放量，换手15.3%，涨幅+5.43%，成交额2.3亿，PE 36.0",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高换手(>15%)",
+      "close_price": 27.0,
+      "snapshot": {
+        "price": 27.0,
+        "pct": 5.428,
+        "turnover": 15.2761,
+        "vol_ratio": 3.93,
+        "amount": 234971680.0,
+        "mktcap": 11653200000.0,
+        "pe": 36.0,
+        "score": 58.2079
+      },
+      "industry": null
+    },
+    {
+      "code": "001258",
+      "name": "立新能源",
+      "rank": 3,
+      "score": 55.463,
+      "scores": {
+        "vol_ratio": 4.19,
+        "turnover": 10.06,
+        "pct": 5.51
+      },
+      "reason": "量比4.2≥1.5放量，换手10.1%，涨幅+5.51%，成交额7.9亿，PE 93.7",
+      "risk_tags": "开盘已涨(追涨属性);当日涨幅较大(>5%);高估值(PE>80)",
+      "close_price": 8.43,
+      "snapshot": {
+        "price": 8.43,
+        "pct": 5.507,
+        "turnover": 10.0573,
+        "vol_ratio": 4.19,
+        "amount": 793867422.0,
+        "mktcap": 7868000005.62,
+        "pe": 93.667,
+        "score": 55.4629
+      },
+      "industry": null
+    },
+    {
+      "code": "002580",
+      "name": "圣阳股份",
+      "rank": 4,
+      "score": 54.722,
+      "scores": {
+        "vol_ratio": 2.91,
+        "turnover": 13.99,
+        "pct": 4.46
+      },
+      "reason": "量比2.9≥1.5放量，换手14.0%，涨幅+4.46%，成交额9.7亿，PE 37.7",
+      "risk_tags": "开盘已涨(追涨属性)",
+      "close_price": 15.45,
+      "snapshot": {
+        "price": 15.45,
+        "pct": 4.462,
+        "turnover": 13.9876,
+        "vol_ratio": 2.91,
+        "amount": 967807622.0,
+        "mktcap": 7012275941.85,
+        "pe": 37.683,
+        "score": 54.7216
+      },
+      "industry": null
+    },
+    {
+      "code": "605162",
+      "name": "新中港",
+      "rank": 5,
+      "score": 54.282,
+      "scores": {
+        "vol_ratio": 5.55,
+        "turnover": 6.44,
+        "pct": 4.35
+      },
+      "reason": "量比5.5≥1.5放量，换手6.4%，涨幅+4.35%，成交额2.2亿，PE 24.8",
+      "risk_tags": "开盘已涨(追涨属性);量比异常放大(>5)",
+      "close_price": 7.68,
+      "snapshot": {
+        "price": 7.68,
+        "pct": 4.348,
+        "turnover": 6.4359,
+        "vol_ratio": 5.55,
+        "amount": 219050697.0,
+        "mktcap": 3401059668.48,
+        "pe": 24.774,
+        "score": 54.2822
+      },
+      "industry": null
+    }
+  ]
+}
