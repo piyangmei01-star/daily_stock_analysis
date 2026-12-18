@@ -1,0 +1,111 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261218_132306471233_393d88",
+  "task": "quality",
+  "run_date": "2026-12-18",
+  "run_time_bj": "2026-12-18 13:23:06",
+  "data_date": "2026-12-18",
+  "data_source": "sina_market_center",
+  "quote_basis": "intraday",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 707,
+  "counts": {
+    "universe": 707,
+    "pass1": 707,
+    "pass2": 339,
+    "pass3": 27
+  },
+  "market_env": {
+    "captured_at": "2026-12-18 13:16:12",
+    "kline_integrity": {
+      "ok": 339,
+      "total": 339,
+      "rate": 1.0,
+      "sources": {
+        "eastmoney_kline_fqt1": 79,
+        "sina_kline_day": 260
+      },
+      "adjustments": {
+        "qfq": 79,
+        "none": 260
+      }
+    }
+  },
+  "picks": [
+    {
+      "code": "603019",
+      "name": "中科曙光",
+      "rank": 1,
+      "score": 81.289,
+      "scores": {
+        "fund_score": 77.768,
+        "trend20": 3.65,
+        "profit_g": 78.51,
+        "rev_g": 38.75,
+        "roe": 7.48
+      },
+      "reason": "净利+79%/营收+39%双增，ROE 7.5%；收盘>MA20>MA60多头，20日涨幅3.7%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 80.73,
+      "snapshot": {
+        "price": 80.73,
+        "pct": -0.567,
+        "turnover": 0.5742,
+        "vol_ratio": null,
+        "amount": 683521536.0,
+        "mktcap": 118049081561.19,
+        "profit_g": 78.51,
+        "rev_g": 38.7549,
+        "roe": 7.48,
+        "eps": 1.179,
+        "trend20": 3.6512,
+        "fund_score": 77.7676,
+        "total": 81.2892
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "600428",
+      "name": "中远海特",
+      "rank": 2,
+      "score": 79.313,
+      "scores": {
+        "fund_score": 84.491,
+        "trend20": 9.09,
+        "profit_g": 96.91,
+        "rev_g": 36.27,
+        "roe": 14.85
+      },
+      "reason": "净利+97%/营收+36%双增，ROE 14.8%；收盘>MA20>MA60多头，20日涨幅9.1%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 12.4,
+      "snapshot": {
+        "price": 12.4,
+        "pct": 3.076,
+        "turnover": 0.5509,
+        "vol_ratio": null,
+        "amount": 185633438.0,
+        "mktcap": 34024612898.0,
+        "profit_g": 96.91,
+        "rev_g": 36.2692,
+        "roe": 14.85,
+        "eps": 0.954,
+        "trend20": 9.0909,
+        "fund_score": 84.4907,
+        "total": 79.3129
+      },
+      "industry": "其他"
+    }
+  ],
+  "picks_count": 2,
+  "codes": [
+    "603019",
+    "600428"
+  ],
+  "codes_hash": "2b6e767e6a1e5587567a557640f271706092d218e5c96d8869b23ce4de21c975",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 +0.20% | 中国金龙 +0.34% | 离岸人民币 -0.02%\n   AI排雷: 未见明显利空。泰铢跌至20个月低点、伊朗外贸数据停发属局部新兴市场风险，对A股开盘影响有限。\n   情绪定调: 中性，外部扰动有限，关注结构性机会。\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top2** 12-18 13:23\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n\n1. **中科曙光**(603019) 80.73 -0.57% []\n   净利+79% 营收+39% ROE 7.5% | 20日涨4% 市值1180亿\n2. **中远海特**(600428) 12.40 +3.08% []\n   净利+97% 营收+36% ROE 14.8% | 20日涨9% 市值340亿\n\n**📋 自选股表现**\n🔴 中远海控 +2.13%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "bd67160b4e87b6c105b1386d042e71a528362a25716e6ea8748e3c61892bbd57",
+  "persisted_at": "2026-12-18 13:23:10",
+  "immutable": true
+}
