@@ -1,0 +1,109 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261222_020640933668_3188ff",
+  "task": "quality",
+  "run_date": "2026-12-22",
+  "run_time_bj": "2026-12-22 02:06:40",
+  "data_date": "2026-12-21",
+  "data_source": "sina_market_center",
+  "quote_basis": "prev_close",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 1200,
+  "counts": {
+    "universe": 1200,
+    "pass1": 1200,
+    "pass2": 500,
+    "pass3": 44
+  },
+  "market_env": {
+    "captured_at": "2026-12-22 02:01:58",
+    "kline_integrity": {
+      "ok": 496,
+      "total": 500,
+      "rate": 0.992,
+      "sources": {
+        "sina_kline_day": 496
+      },
+      "adjustments": {
+        "none": 496
+      }
+    }
+  },
+  "picks": [
+    {
+      "code": "301606",
+      "name": "绿联科技",
+      "rank": 1,
+      "score": 90.173,
+      "scores": {
+        "fund_score": 90.295,
+        "trend20": 3.02,
+        "profit_g": 50.66,
+        "rev_g": 44.26,
+        "roe": 19.4
+      },
+      "reason": "净利+51%/营收+44%双增，ROE 19.4%；收盘>MA20>MA60多头，20日涨幅3.0%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 66.95,
+      "snapshot": {
+        "price": 66.95,
+        "pct": 0.15,
+        "turnover": 1.905,
+        "vol_ratio": null,
+        "amount": 209028001.0,
+        "mktcap": 27778211511.7,
+        "profit_g": 50.66,
+        "rev_g": 44.264,
+        "roe": 19.4,
+        "eps": 1.6951,
+        "trend20": 3.0158,
+        "fund_score": 90.2951,
+        "total": 90.1734
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "000792",
+      "name": "盐湖股份",
+      "rank": 2,
+      "score": 82.609,
+      "scores": {
+        "fund_score": 91.669,
+        "trend20": 10.26,
+        "profit_g": 90.09,
+        "rev_g": 58.37,
+        "roe": 18.96
+      },
+      "reason": "净利+90%/营收+58%双增，ROE 19.0%；收盘>MA20>MA60多头，20日涨幅10.3%≤15%；行业分散[其他]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 23.74,
+      "snapshot": {
+        "price": 23.74,
+        "pct": -1.042,
+        "turnover": 0.4718,
+        "vol_ratio": null,
+        "amount": 593799671.0,
+        "mktcap": 125621932123.34,
+        "profit_g": 90.09,
+        "rev_g": 58.372,
+        "roe": 18.96,
+        "eps": 1.6895,
+        "trend20": 10.2647,
+        "fund_score": 91.669,
+        "total": 82.6093
+      },
+      "industry": "其他"
+    }
+  ],
+  "picks_count": 2,
+  "codes": [
+    "301606",
+    "000792"
+  ],
+  "codes_hash": "422a8f83109d0cf12dc196c7a91a94fee351bf2f2f60c7e303536d8cf41fbc50",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 -0.27% | 中国金龙 -0.25% | 离岸人民币 -0.02%\n   AI排雷: 中东局势升级：美军空袭伊拉克、伊朗击落美军无人机、以色列称已下令打击伊朗，油价与避险情绪或压制A股开盘。 ⚠️\n   情绪定调: 谨慎，外部地缘冲突升温，关注能源与军工板块波动。\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top2** 12-22 02:06\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n\n1. **绿联科技**(301606) 66.95 +0.15% []\n   净利+51% 营收+44% ROE 19.4% | 20日涨3% 市值278亿\n2. **盐湖股份**(000792) 23.74 -1.04% []\n   净利+90% 营收+58% ROE 19.0% | 20日涨10% 市值1256亿\n\n**📋 自选股表现**\n🟢 中远海控 -0.73%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "35a21238118e148195135a1781fb07b4bd01849057feeb2ba382f73dafa1cd49",
+  "persisted_at": "2026-12-22 02:06:46",
+  "immutable": true
+}

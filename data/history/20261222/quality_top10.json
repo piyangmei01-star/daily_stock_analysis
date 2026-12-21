@@ -1,0 +1,87 @@
+{
+  "run_id": "quality_20261222_020640933668_3188ff",
+  "model_version": "v2.0-stage1",
+  "market_env": {
+    "captured_at": "2026-12-22 02:01:58",
+    "kline_integrity": {
+      "ok": 496,
+      "total": 500,
+      "rate": 0.992,
+      "sources": {
+        "sina_kline_day": 496
+      },
+      "adjustments": {
+        "none": 496
+      }
+    }
+  },
+  "data_date": "2026-12-21",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-12-22 02:06:46",
+  "picks": [
+    {
+      "code": "301606",
+      "name": "绿联科技",
+      "rank": 1,
+      "score": 90.173,
+      "scores": {
+        "fund_score": 90.295,
+        "trend20": 3.02,
+        "profit_g": 50.66,
+        "rev_g": 44.26,
+        "roe": 19.4
+      },
+      "reason": "净利+51%/营收+44%双增，ROE 19.4%；收盘>MA20>MA60多头，20日涨幅3.0%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 66.95,
+      "snapshot": {
+        "price": 66.95,
+        "pct": 0.15,
+        "turnover": 1.905,
+        "vol_ratio": null,
+        "amount": 209028001.0,
+        "mktcap": 27778211511.7,
+        "profit_g": 50.66,
+        "rev_g": 44.264,
+        "roe": 19.4,
+        "eps": 1.6951,
+        "trend20": 3.0158,
+        "fund_score": 90.2951,
+        "total": 90.1734
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "000792",
+      "name": "盐湖股份",
+      "rank": 2,
+      "score": 82.609,
+      "scores": {
+        "fund_score": 91.669,
+        "trend20": 10.26,
+        "profit_g": 90.09,
+        "rev_g": 58.37,
+        "roe": 18.96
+      },
+      "reason": "净利+90%/营收+58%双增，ROE 19.0%；收盘>MA20>MA60多头，20日涨幅10.3%≤15%；行业分散[其他]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 23.74,
+      "snapshot": {
+        "price": 23.74,
+        "pct": -1.042,
+        "turnover": 0.4718,
+        "vol_ratio": null,
+        "amount": 593799671.0,
+        "mktcap": 125621932123.34,
+        "profit_g": 90.09,
+        "rev_g": 58.372,
+        "roe": 18.96,
+        "eps": 1.6895,
+        "trend20": 10.2647,
+        "fund_score": 91.669,
+        "total": 82.6093
+      },
+      "industry": "其他"
+    }
+  ]
+}
