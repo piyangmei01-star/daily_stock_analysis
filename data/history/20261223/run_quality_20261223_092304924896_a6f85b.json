@@ -1,0 +1,39 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261223_092304924896_a6f85b",
+  "task": "quality",
+  "run_date": "2026-12-23",
+  "run_time_bj": "2026-12-23 09:23:04",
+  "data_date": "2026-12-22",
+  "data_source": "sina_market_center",
+  "quote_basis": "prev_close",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 0,
+  "counts": {
+    "universe": 0,
+    "pass1": 0,
+    "pass2": 0,
+    "pass3": 0
+  },
+  "market_env": {
+    "captured_at": "2026-12-23 09:21:56",
+    "hs300_price": 3956.5,
+    "hs300_pct": 0.0,
+    "kline_integrity": {
+      "ok": 0,
+      "total": 0,
+      "rate": 0.0,
+      "sources": {},
+      "adjustments": {}
+    }
+  },
+  "picks": [],
+  "picks_count": 0,
+  "codes": [],
+  "codes_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 +0.16% | 中国金龙 +1.24% | 离岸人民币 +0.03%\n   AI排雷: 央行公开市场净回笼1300亿元，人民币中间价调低21点，资金面与汇率小幅偏紧；未见明显利空。\n   情绪定调: 中性偏谨慎，港股与恒指期货走强，A股开盘情绪平稳。\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n今日无同时满足「业绩质量+趋势多头」的候选，建议观望。",
+  "push_text_hash": "db3edda7a69bced5adf1a0f14d515b04648e36520dc948da6dbc32520516d10f",
+  "persisted_at": "2026-12-23 09:23:07",
+  "immutable": true
+}
