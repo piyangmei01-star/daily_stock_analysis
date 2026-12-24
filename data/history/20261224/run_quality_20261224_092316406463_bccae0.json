@@ -1,0 +1,39 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261224_092316406463_bccae0",
+  "task": "quality",
+  "run_date": "2026-12-24",
+  "run_time_bj": "2026-12-24 09:23:16",
+  "data_date": "2026-12-23",
+  "data_source": "sina_market_center",
+  "quote_basis": "prev_close",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 0,
+  "counts": {
+    "universe": 0,
+    "pass1": 0,
+    "pass2": 0,
+    "pass3": 0
+  },
+  "market_env": {
+    "captured_at": "2026-12-24 09:21:51",
+    "hs300_price": 3929.45,
+    "hs300_pct": 0.0,
+    "kline_integrity": {
+      "ok": 0,
+      "total": 0,
+      "rate": 0.0,
+      "sources": {},
+      "adjustments": {}
+    }
+  },
+  "picks": [],
+  "picks_count": 0,
+  "codes": [],
+  "codes_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 +0.23% | 中国金龙 -0.02% | 离岸人民币 -0.02%\n   AI排雷: 央行公开市场净回笼585亿元，港股开盘恒指、恒生科技均跌约0.36%，外部情绪偏弱；未见明显重大利空。\n   情绪定调: 中性偏谨慎，流动性小幅回笼叠加港股低开，开盘情绪略承压。\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n今日无同时满足「业绩质量+趋势多头」的候选，建议观望。",
+  "push_text_hash": "0c4cbf1bc0ffabf1ad5ed057602b5260975aa1be5b6b71755d8a5d17fb7ca7c9",
+  "persisted_at": "2026-12-24 09:23:19",
+  "immutable": true
+}
