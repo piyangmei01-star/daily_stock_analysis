@@ -1,0 +1,87 @@
+{
+  "run_id": "quality_20261226_092525891092_683246",
+  "model_version": "v2.0-stage1",
+  "market_env": {
+    "captured_at": "2026-12-26 09:21:45",
+    "kline_integrity": {
+      "ok": 265,
+      "total": 265,
+      "rate": 1.0,
+      "sources": {
+        "sina_kline_day": 265
+      },
+      "adjustments": {
+        "none": 265
+      }
+    }
+  },
+  "data_date": "2026-12-25",
+  "data_source": "sina_market_center",
+  "data_updated_at": "2026-12-26 09:25:30",
+  "picks": [
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "rank": 1,
+      "score": 99.381,
+      "scores": {
+        "fund_score": 99.642,
+        "trend20": 0.33,
+        "profit_g": 60.64,
+        "rev_g": 38.59,
+        "roe": 22.42
+      },
+      "reason": "净利+61%/营收+39%双增，ROE 22.4%；收盘>MA20>MA60多头，20日涨幅0.3%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 154.5,
+      "snapshot": {
+        "price": 154.5,
+        "pct": -1.511,
+        "turnover": 0.5012,
+        "vol_ratio": null,
+        "amount": 1928460126.0,
+        "mktcap": 468892678197.0,
+        "profit_g": 60.64,
+        "rev_g": 38.594,
+        "roe": 22.42,
+        "eps": 6.66,
+        "trend20": 0.3312,
+        "fund_score": 99.6423,
+        "total": 99.3811
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "000792",
+      "name": "盐湖股份",
+      "rank": 2,
+      "score": 90.202,
+      "scores": {
+        "fund_score": 92.299,
+        "trend20": 4.11,
+        "profit_g": 90.09,
+        "rev_g": 58.37,
+        "roe": 18.96
+      },
+      "reason": "净利+90%/营收+58%双增，ROE 19.0%；收盘>MA20>MA60多头，20日涨幅4.1%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 23.57,
+      "snapshot": {
+        "price": 23.57,
+        "pct": -0.296,
+        "turnover": 0.5737,
+        "vol_ratio": null,
+        "amount": 719769495.0,
+        "mktcap": 124722364791.37,
+        "profit_g": 90.09,
+        "rev_g": 58.372,
+        "roe": 18.96,
+        "eps": 1.6895,
+        "trend20": 4.1078,
+        "fund_score": 92.2988,
+        "total": 90.2018
+      },
+      "industry": "其他"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261226_092525891092_683246",
+  "task": "quality",
+  "run_date": "2026-12-26",
+  "run_time_bj": "2026-12-26 09:25:25",
+  "data_date": "2026-12-25",
+  "data_source": "sina_market_center",
+  "quote_basis": "close",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 553,
+  "counts": {
+    "universe": 553,
+    "pass1": 553,
+    "pass2": 265,
+    "pass3": 54
+  },
+  "market_env": {
+    "captured_at": "2026-12-26 09:21:45",
+    "kline_integrity": {
+      "ok": 265,
+      "total": 265,
+      "rate": 1.0,
+      "sources": {
+        "sina_kline_day": 265
+      },
+      "adjustments": {
+        "none": 265
+      }
+    }
+  },
+  "picks": [
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "rank": 1,
+      "score": 99.381,
+      "scores": {
+        "fund_score": 99.642,
+        "trend20": 0.33,
+        "profit_g": 60.64,
+        "rev_g": 38.59,
+        "roe": 22.42
+      },
+      "reason": "净利+61%/营收+39%双增，ROE 22.4%；收盘>MA20>MA60多头，20日涨幅0.3%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 154.5,
+      "snapshot": {
+        "price": 154.5,
+        "pct": -1.511,
+        "turnover": 0.5012,
+        "vol_ratio": null,
+        "amount": 1928460126.0,
+        "mktcap": 468892678197.0,
+        "profit_g": 60.64,
+        "rev_g": 38.594,
+        "roe": 22.42,
+        "eps": 6.66,
+        "trend20": 0.3312,
+        "fund_score": 99.6423,
+        "total": 99.3811
+      },
+      "industry": "其他"
+    },
+    {
+      "code": "000792",
+      "name": "盐湖股份",
+      "rank": 2,
+      "score": 90.202,
+      "scores": {
+        "fund_score": 92.299,
+        "trend20": 4.11,
+        "profit_g": 90.09,
+        "rev_g": 58.37,
+        "roe": 18.96
+      },
+      "reason": "净利+90%/营收+58%双增，ROE 19.0%；收盘>MA20>MA60多头，20日涨幅4.1%≤15%；行业分散[其他]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 23.57,
+      "snapshot": {
+        "price": 23.57,
+        "pct": -0.296,
+        "turnover": 0.5737,
+        "vol_ratio": null,
+        "amount": 719769495.0,
+        "mktcap": 124722364791.37,
+        "profit_g": 90.09,
+        "rev_g": 58.372,
+        "roe": 18.96,
+        "eps": 1.6895,
+        "trend20": 4.1078,
+        "fund_score": 92.2988,
+        "total": 90.2018
+      },
+      "industry": "其他"
+    }
+  ],
+  "picks_count": 2,
+  "codes": [
+    "603259",
+    "000792"
+  ],
+  "codes_hash": "cfac2689cc4db7c79583aa710a5bad65f5f597f34aed78ca3d9476b99cf0d9a0",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 -0.05% | 中国金龙 +2.03% | 离岸人民币 +0.00%\n   AI排雷: 未见明显利空。北京金融规划支持科创板、创业板改革及券商发展属利好；白酒价格走弱仅影响板块；日本邮政银行数据泄露、俄德情报摩擦为外部扰动，影响有限。\n   情绪定调: 中性偏乐观：政策面积极，ETF净流入218亿，外部扰动有限。\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top2** 12-26 09:25\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n\n1. **药明康德**(603259) 154.50 -1.51% []\n   净利+61% 营收+39% ROE 22.4% | 20日涨0% 市值4689亿\n2. **盐湖股份**(000792) 23.57 -0.30% []\n   净利+90% 营收+58% ROE 19.0% | 20日涨4% 市值1247亿\n\n**📋 自选股表现**\n🟢 中远海控 -0.27%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "4a43798923bc1748d27acb5e33836597d6ce70776b6c2849a1d600fb53abc64c",
+  "persisted_at": "2026-12-26 09:25:30",
+  "immutable": true
+}
