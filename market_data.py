@@ -444,8 +444,11 @@ KLINE_SINA_URL = ("https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_t=/"
 
 def fetch_daily_kline(code, lmt=80):
     """返回 (close_series, source, adjustment, data_date)。
-    主源东财 fqt=1 前复权（与 V1 口径一致）；失败切新浪不复权日K。
-    口径差异被显式返回并写入归档，绝不隐瞒；两源都失败抛异常，
+    日K链路：东财 fqt=1 前复权 -> 腾讯 qfq 前复权 -> 新浪不复权。
+    腾讯只接受 qfqday（[date, open, close, high, low, volume]，close 取 index 2），
+    绝不用 day 冒充复权数据；至少 70 行才接受。
+    口径差异被显式返回并写入归档，绝不隐瞒；新浪不复权会被
+    quality_screen_v2 的复权守卫拒绝；三源都失败抛异常，
     绝不静默当作「趋势不通过」（2026-11-12 补录只出 2 只的根因）。"""
     import pandas as pd
     for host in ["push2his.eastmoney.com", "33.push2his.eastmoney.com"]:
@@ -462,6 +465,19 @@ def fetch_daily_kline(code, lmt=80):
         except Exception:
             continue
     try:
+        sym = _tx_symbol(code)
+        r = requests.get("https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+            params={"param": f"{sym},day,,,{lmt},qfq"},
+            headers={"User-Agent": EM_HEADERS["User-Agent"],
+                     "Referer": "https://web.ifzq.gtimg.cn/"}, timeout=8)
+        d = (r.json().get("data") or {}).get(sym) or {}
+        rows = d.get("qfqday")
+        if rows and len(rows) >= 70:
+            return (pd.Series([float(x[2]) for x in rows]),
+                    "tencent_kline_qfq", "qfq", rows[-1][0])
+    except Exception:
+        pass
+    try:
         sym = ("sh" if code.startswith("6") else "sz") + code
         r = requests.get(KLINE_SINA_URL,
             params={"symbol": sym, "scale": "240", "ma": "no", "datalen": str(lmt)},
@@ -473,7 +489,7 @@ def fetch_daily_kline(code, lmt=80):
                     "sina_kline_day", "none", d[-1]["day"])
     except Exception:
         pass
-    raise MarketDataError(f"日K两源均失败: {code}")
+    raise MarketDataError(f"日K三源均失败: {code}")
 
 def _cache_paths(data_date, quote_basis):
     stem = f"snapshot_{data_date.replace('-', '')}_{quote_basis}"
