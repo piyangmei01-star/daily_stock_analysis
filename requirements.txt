@@ -82,6 +82,6 @@ fastapi-guard>=8.1.1        # Optional security middleware (GUARD_ENABLED=true):
 # removed or replaced, update the URL and hash here or installs of this file will fail.
 fxmacrodata-public-client @ https://github.com/fxmacrodata/fxmacrodata-public-client/releases/download/v0.1.0/fxmacrodata_public_client-0.1.0-py3-none-any.whl#sha256=5c60ff217243ff4001f178d4fdd8c3c8ce29001ad1ea0a170ed96606f0dd07c8
 
-# ---- A股选股 V2 推送/验收链路显式依赖（2026-11-13 追加）----
+# ---- A-share V2 push/acceptance chain explicit dependencies (added 2026-11-13) ----
 requests>=2.31
 pytz>=2023.3
