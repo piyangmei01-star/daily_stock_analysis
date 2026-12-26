@@ -140,6 +140,74 @@ def trend_ok_v2(code):
         return code, ma20, ma60, chg20
     return None
 
+
+INDUSTRY_COVERAGE_MIN = 0.80
+INDUSTRY_GUARD_WARNING = "行业数据不足，本次未做行业分散"
+
+
+def named_industry(ind):
+    """仅已命名行业计入覆盖率与分散上限；缺失/占位符一律视为行业缺失。"""
+    if ind is None:
+        return None
+    try:
+        if pd.isna(ind):
+            return None
+    except (TypeError, ValueError):
+        pass
+    s = str(ind).strip()
+    if not s or s in ("其他", "未知", "None", "nan"):
+        return None
+    return s
+
+
+def apply_industry_guard(top10, industry):
+    """Top10 行业覆盖率 <80% 时跳过行业分散，按总分取 Top10；
+    覆盖率正常时，缺失行业不归入"其他"，也不占用已命名行业的 2 只上限。
+
+    返回 (top_df, guard_info)。
+    """
+    n = len(top10)
+    named = [named_industry(industry.get(c)) for c in top10["code"]]
+    covered = sum(1 for x in named if x)
+    coverage = covered / n if n else 0.0
+    guard_ok = coverage >= INDUSTRY_COVERAGE_MIN
+    info = {
+        "coverage": round(coverage, 4),
+        "threshold": INDUSTRY_COVERAGE_MIN,
+        "ok": guard_ok,
+        "warning": "" if guard_ok else INDUSTRY_GUARD_WARNING,
+        "named": covered,
+        "total": n,
+    }
+    if not guard_ok:
+        return top10.copy(), info
+    picked, cnt = [], {}
+    for pos, (_, r) in enumerate(top10.iterrows()):
+        ind = named[pos]
+        if ind:
+            if cnt.get(ind, 0) >= 2:
+                continue
+            cnt[ind] = cnt.get(ind, 0) + 1
+        picked.append(r)
+        if len(picked) >= 10:
+            break
+    return pd.DataFrame(picked), info
+
+
+def check_kline_adjustments(stat, rate, tot):
+    """趋势统计完成后硬校验：复权口径出现任何非 qfq 即拒绝产出、拒绝推送。"""
+    adjustments = dict(stat.get("adjustments") or {})
+    sources = dict(stat.get("sources") or {})
+    bad = {k: v for k, v in adjustments.items() if k != "qfq"}
+    detail = (f"来源={sources} 复权口径={adjustments} "
+              f"成功率={rate:.1%}(ok={stat.get('ok', 0)}/{tot})")
+    if bad:
+        msg = f"日K复权口径非qfq({bad})，{detail}；拒绝产出、拒绝推送"
+        hs.log_event(TASK, "ERROR", msg)
+        raise RuntimeError(msg)
+    return detail
+
+
 def main():
     v1.fetch_quotes_df = robust_fetch_quotes_df  # V2侧替换数据获取，V1过滤算法不变
     v1.trend_ok = trend_ok_v2  # V2侧替换日K数据获取，MA/趋势判断逻辑与V1完全一致
@@ -173,6 +241,7 @@ def main():
         if tot and rate < 0.80:
             hs.log_event(TASK, "ERROR", f"日K成功率{rate:.1%}<80%，拒绝产出残缺Top10名单")
             raise RuntimeError(f"日K数据不完整(成功率{rate:.1%})，拒绝用残缺数据冒充完整选股")
+        check_kline_adjustments(_KLINE_STAT, rate, tot)
         counts = {"universe": len(snap), "pass1": len(snap), "pass2": len(fund), "pass3": len(passed)}
 
         if not passed:
@@ -221,19 +290,18 @@ def main():
         final = fund[fund["code"].isin(passed.keys())].copy()
         final["trend20"] = final["code"].map(lambda c: passed[c][2])
         final["total"] = final["fund_score"] * 0.65 + (30 - final["trend20"].clip(0, 30)) / 30 * 35
-        top = final.sort_values("total", ascending=False).head(10)
-
-        industry = v1.get_industry_map(top["code"].tolist())
-        picked, cnt = [], {}
-        for _, r in top.iterrows():
-            ind = industry.get(r["code"], "其他")
-            if cnt.get(ind, 0) >= 2:
-                continue
-            cnt[ind] = cnt.get(ind, 0) + 1
-            picked.append(r)
-            if len(picked) >= 10:
-                break
-        top = pd.DataFrame(picked)
+        top10 = final.sort_values("total", ascending=False).head(10)
+        industry = v1.get_industry_map(top10["code"].tolist())
+        top, guard_info = apply_industry_guard(top10, industry)
+        env["industry_guard"] = guard_info
+        if guard_info["warning"]:
+            warn_msg = (f"{guard_info['warning']}（Top10行业覆盖率"
+                        f"{guard_info['coverage']:.1%} < {guard_info['threshold']:.0%}，"
+                        f"已命名{guard_info['named']}/{guard_info['total']}）")
+            hs.log_event(TASK, "WARN", warn_msg)
+            log("WARN: " + warn_msg)
+        else:
+            log(f"行业分散校验通过: Top10行业覆盖率{guard_info['coverage']:.1%}")
 
         snap_meta = dict(_SNAPSHOT_META)
         run_meta = {
@@ -245,6 +313,7 @@ def main():
             "model_version": MODEL_VERSION,
             "universe": counts.get("universe"),
             "counts": counts,
+            "industry_guard": guard_info,
             "market_env": env,
         }
         # 每次运行一个全局唯一 run_id，绝不复用/覆盖历史批次
@@ -265,7 +334,13 @@ def main():
         # Top10 名单（与推送文本同源，不重新排序/计算）
         pick_rows = []
         for i, (_, r) in enumerate(top.iterrows(), 1):
-            ind = industry.get(r["code"], "其他")
+            ind = named_industry(industry.get(r["code"]))
+            if not guard_info["ok"]:
+                reason_tail = guard_info["warning"]
+            elif ind:
+                reason_tail = f"行业分散[{ind}]"
+            else:
+                reason_tail = "行业缺失(未计入分散上限)"
             pick_rows.append({
                 "code": r["code"], "name": r["name"], "rank": i,
                 "score": round(r["total"], 3),
@@ -273,17 +348,23 @@ def main():
                            "profit_g": round(r["profit_g"], 2), "rev_g": round(r["rev_g"], 2),
                            "roe": round(r["roe"], 2)},
                 "reason": (f"净利+{r['profit_g']:.0f}%/营收+{r['rev_g']:.0f}%双增，ROE {r['roe']:.1f}%；"
-                           f"收盘>MA20>MA60多头，20日涨幅{r['trend20']:.1f}%≤15%；行业分散[{ind}]"),
+                           f"收盘>MA20>MA60多头，20日涨幅{r['trend20']:.1f}%≤15%；{reason_tail}"),
                 "risk_tags": risk_tags(r),
-                "close_price": r["price"], "snapshot": snapshot_of(r), "industry": ind})
+                "close_price": r["price"], "snapshot": snapshot_of(r), "industry": ind or ""})
         n_pick = hs.save_picks(conn, run_id, TASK, run_date, MODEL_VERSION, pick_rows,
                                meta=run_meta)
 
         # 推送文本：与 pick_rows 完全同源（同一个 top DataFrame）
+        guard_line = (guard_info["warning"] if not guard_info["ok"]
+                      else "行业分散(同行业最多2只)")
         lines = [f"💎 **质量选股 Top{len(top)}** {hs.now_bj().strftime('%m-%d %H:%M')}\n",
-                 "三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散\n"]
+                 f"三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | {guard_line}\n"]
+        if guard_info["warning"]:
+            lines.append(f"⚠️ {guard_info['warning']}（Top10行业覆盖率"
+                         f"{guard_info['coverage']:.1%}，已命名{guard_info['named']}/{guard_info['total']}，"
+                         f"阈值{guard_info['threshold']:.0%}）")
         for i, (_, r) in enumerate(top.iterrows(), 1):
-            ind = industry.get(r["code"], "")
+            ind = named_industry(industry.get(r["code"])) or ""
             lines.append(f"{i}. **{r['name']}**({r['code']}) {r['price']:.2f} {r['pct']:+.2f}% [{ind}]")
             lines.append(f"   净利+{r['profit_g']:.0f}% 营收+{r['rev_g']:.0f}% ROE {r['roe']:.1f}% "
                          f"| 20日涨{r['trend20']:.0f}% 市值{r['mktcap']/1e8:.0f}亿")
@@ -319,6 +400,7 @@ def main():
         # 派生「最新视图」文件（可更新；下游 AI/验收读取。真相源是上面的独立文件）
         hs.archive_json(run_date, "quality_top10.json",
                         {"run_id": run_id, "model_version": MODEL_VERSION, "market_env": env,
+                         "industry_guard": guard_info,
                          "data_date": run_meta["data_date"], "data_source": run_meta["data_source"],
                          "data_updated_at": hs._ts(), "picks": pick_rows})
         hs.archive_json(run_date, "quality_candidates.json",
