@@ -1,0 +1,386 @@
+{
+  "schema": "v2_run_snapshot/1",
+  "run_id": "quality_20261227_092333923288_6ed778",
+  "task": "quality",
+  "run_date": "2026-12-27",
+  "run_time_bj": "2026-12-27 09:23:33",
+  "data_date": "2026-12-25",
+  "data_source": "sina_market_center",
+  "quote_basis": "close",
+  "date_source": "calendar_inferred",
+  "model_version": "v2.0-stage1",
+  "universe": 553,
+  "counts": {
+    "universe": 553,
+    "pass1": 553,
+    "pass2": 265,
+    "pass3": 56
+  },
+  "market_env": {
+    "captured_at": "2026-12-27 09:21:39",
+    "hs300_price": 3902.84,
+    "hs300_pct": -0.68,
+    "sh_index_price": 3557.74,
+    "sh_index_pct": -0.72,
+    "kline_integrity": {
+      "ok": 265,
+      "total": 265,
+      "rate": 1.0,
+      "sources": {
+        "eastmoney_kline_fqt1": 218,
+        "tencent_kline_qfq": 47
+      },
+      "adjustments": {
+        "qfq": 265
+      }
+    },
+    "industry_guard": {
+      "coverage": 1.0,
+      "threshold": 0.8,
+      "ok": true,
+      "warning": "",
+      "named": 10,
+      "total": 10
+    }
+  },
+  "picks": [
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "rank": 1,
+      "score": 99.381,
+      "scores": {
+        "fund_score": 99.642,
+        "trend20": 0.33,
+        "profit_g": 60.64,
+        "rev_g": 38.59,
+        "roe": 22.42
+      },
+      "reason": "净利+61%/营收+39%双增，ROE 22.4%；收盘>MA20>MA60多头，20日涨幅0.3%≤15%；行业分散[医疗服务]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 154.5,
+      "snapshot": {
+        "price": 154.5,
+        "pct": -1.511,
+        "turnover": 0.5012,
+        "vol_ratio": null,
+        "amount": 1928460126.0,
+        "mktcap": 468892678197.0,
+        "profit_g": 60.64,
+        "rev_g": 38.594,
+        "roe": 22.42,
+        "eps": 6.66,
+        "trend20": 0.3312,
+        "fund_score": 99.6423,
+        "total": 99.3811
+      },
+      "industry": "医疗服务"
+    },
+    {
+      "code": "000792",
+      "name": "盐湖股份",
+      "rank": 2,
+      "score": 90.202,
+      "scores": {
+        "fund_score": 92.299,
+        "trend20": 4.11,
+        "profit_g": 90.09,
+        "rev_g": 58.37,
+        "roe": 18.96
+      },
+      "reason": "净利+90%/营收+58%双增，ROE 19.0%；收盘>MA20>MA60多头，20日涨幅4.1%≤15%；行业分散[农化制品]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 23.57,
+      "snapshot": {
+        "price": 23.57,
+        "pct": -0.296,
+        "turnover": 0.5737,
+        "vol_ratio": null,
+        "amount": 719769495.0,
+        "mktcap": 124722364791.37,
+        "profit_g": 90.09,
+        "rev_g": 58.372,
+        "roe": 18.96,
+        "eps": 1.6895,
+        "trend20": 4.1078,
+        "fund_score": 92.2988,
+        "total": 90.2018
+      },
+      "industry": "农化制品"
+    },
+    {
+      "code": "002648",
+      "name": "卫星化学",
+      "rank": 3,
+      "score": 86.373,
+      "scores": {
+        "fund_score": 91.542,
+        "trend20": 6.97,
+        "profit_g": 141.24,
+        "rev_g": 33.49,
+        "roe": 24.45
+      },
+      "reason": "净利+141%/营收+33%双增，ROE 24.4%；收盘>MA20>MA60多头，20日涨幅7.0%≤15%；行业分散[化学制品]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 25.79,
+      "snapshot": {
+        "price": 25.79,
+        "pct": -0.655,
+        "turnover": 0.3544,
+        "vol_ratio": null,
+        "amount": 308363640.0,
+        "mktcap": 86877372345.1,
+        "profit_g": 141.24,
+        "rev_g": 33.4851,
+        "roe": 24.45,
+        "eps": 2.69,
+        "trend20": 6.9681,
+        "fund_score": 91.5418,
+        "total": 86.3728
+      },
+      "industry": "化学制品"
+    },
+    {
+      "code": "600150",
+      "name": "中国船舶",
+      "rank": 4,
+      "score": 83.043,
+      "scores": {
+        "fund_score": 77.574,
+        "trend20": 2.04,
+        "profit_g": 129.67,
+        "rev_g": 22.08,
+        "roe": 8.99
+      },
+      "reason": "净利+130%/营收+22%双增，ROE 9.0%；收盘>MA20>MA60多头，20日涨幅2.0%≤15%；行业分散[航海装备Ⅱ]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 36.01,
+      "snapshot": {
+        "price": 36.01,
+        "pct": -0.744,
+        "turnover": 0.5785,
+        "vol_ratio": null,
+        "amount": 1587067311.0,
+        "mktcap": 270997622580.88,
+        "profit_g": 129.67,
+        "rev_g": 22.081,
+        "roe": 8.99,
+        "eps": 1.786,
+        "trend20": 2.0402,
+        "fund_score": 77.5736,
+        "total": 83.0426
+      },
+      "industry": "航海装备Ⅱ"
+    },
+    {
+      "code": "300972",
+      "name": "万辰集团",
+      "rank": 5,
+      "score": 79.733,
+      "scores": {
+        "fund_score": 91.65,
+        "trend20": 12.72,
+        "profit_g": 114.99,
+        "rev_g": 52.15,
+        "roe": 76.06
+      },
+      "reason": "净利+115%/营收+52%双增，ROE 76.1%；收盘>MA20>MA60多头，20日涨幅12.7%≤15%；行业分散[一般零售]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 163.95,
+      "snapshot": {
+        "price": 163.95,
+        "pct": 3.42,
+        "turnover": 1.1094,
+        "vol_ratio": null,
+        "amount": 329963479.0,
+        "mktcap": 32746907054.1,
+        "profit_g": 114.99,
+        "rev_g": 52.1458,
+        "roe": 76.06,
+        "eps": 9.486,
+        "trend20": 12.7191,
+        "fund_score": 91.6498,
+        "total": 79.7334
+      },
+      "industry": "一般零售"
+    },
+    {
+      "code": "301261",
+      "name": "恒工精密",
+      "rank": 6,
+      "score": 77.003,
+      "scores": {
+        "fund_score": 80.344,
+        "trend20": 8.76,
+        "profit_g": 70.9,
+        "rev_g": 43.18,
+        "roe": 8.3
+      },
+      "reason": "净利+71%/营收+43%双增，ROE 8.3%；收盘>MA20>MA60多头，20日涨幅8.8%≤15%；行业分散[通用设备]",
+      "risk_tags": "市值偏小(<100亿)",
+      "close_price": 86.66,
+      "snapshot": {
+        "price": 86.66,
+        "pct": -1.746,
+        "turnover": 10.8742,
+        "vol_ratio": null,
+        "amount": 993724666.0,
+        "mktcap": 9147233639.18,
+        "profit_g": 70.9,
+        "rev_g": 43.1762,
+        "roe": 8.3,
+        "eps": 1.27,
+        "trend20": 8.76,
+        "fund_score": 80.3436,
+        "total": 77.0033
+      },
+      "industry": "通用设备"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "rank": 7,
+      "score": 69.657,
+      "scores": {
+        "fund_score": 66.417,
+        "trend20": 7.3,
+        "profit_g": 38.55,
+        "rev_g": 12.6,
+        "roe": 14.99
+      },
+      "reason": "净利+39%/营收+13%双增，ROE 15.0%；收盘>MA20>MA60多头，20日涨幅7.3%≤15%；行业分散[计算机设备]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 36.76,
+      "snapshot": {
+        "price": 36.76,
+        "pct": 0.851,
+        "turnover": 0.3815,
+        "vol_ratio": null,
+        "amount": 1267559209.0,
+        "mktcap": 336900678178.0,
+        "profit_g": 38.55,
+        "rev_g": 12.6016,
+        "roe": 14.99,
+        "eps": 1.409,
+        "trend20": 7.2971,
+        "fund_score": 66.4167,
+        "total": 69.6575
+      },
+      "industry": "计算机设备"
+    },
+    {
+      "code": "300428",
+      "name": "立中集团",
+      "rank": 8,
+      "score": 68.071,
+      "scores": {
+        "fund_score": 73.714,
+        "trend20": 12.72,
+        "profit_g": 48.47,
+        "rev_g": 25.86,
+        "roe": 10.05
+      },
+      "reason": "净利+48%/营收+26%双增，ROE 10.1%；收盘>MA20>MA60多头，20日涨幅12.7%≤15%；行业分散[汽车零部件]",
+      "risk_tags": "20日涨幅偏高(>10%)",
+      "close_price": 20.91,
+      "snapshot": {
+        "price": 20.91,
+        "pct": -0.143,
+        "turnover": 1.3116,
+        "vol_ratio": null,
+        "amount": 165074210.0,
+        "mktcap": 14335510273.23,
+        "profit_g": 48.47,
+        "rev_g": 25.8603,
+        "roe": 10.05,
+        "eps": 1.35,
+        "trend20": 12.7224,
+        "fund_score": 73.7141,
+        "total": 68.0714
+      },
+      "industry": "汽车零部件"
+    },
+    {
+      "code": "603565",
+      "name": "中谷物流",
+      "rank": 9,
+      "score": 64.676,
+      "scores": {
+        "fund_score": 56.836,
+        "trend20": 6.23,
+        "profit_g": 36.7,
+        "rev_g": 6.04,
+        "roe": 17.27
+      },
+      "reason": "净利+37%/营收+6%双增，ROE 17.3%；收盘>MA20>MA60多头，20日涨幅6.2%≤15%；行业分散[航运港口]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 12.96,
+      "snapshot": {
+        "price": 12.96,
+        "pct": 1.251,
+        "turnover": 0.6352,
+        "vol_ratio": null,
+        "amount": 171809362.0,
+        "mktcap": 27216817814.88,
+        "profit_g": 36.7,
+        "rev_g": 6.0358,
+        "roe": 17.27,
+        "eps": 0.92,
+        "trend20": 6.2295,
+        "fund_score": 56.8364,
+        "total": 64.6759
+      },
+      "industry": "航运港口"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "rank": 10,
+      "score": 63.44,
+      "scores": {
+        "fund_score": 54.963,
+        "trend20": 6.25,
+        "profit_g": 34.23,
+        "rev_g": 3.97,
+        "roe": 16.7
+      },
+      "reason": "净利+34%/营收+4%双增，ROE 16.7%；收盘>MA20>MA60多头，20日涨幅6.2%≤15%；行业分散[煤炭开采]",
+      "risk_tags": "无显著风险标签",
+      "close_price": 28.92,
+      "snapshot": {
+        "price": 28.92,
+        "pct": 0.837,
+        "turnover": 0.2427,
+        "vol_ratio": null,
+        "amount": 679783866.0,
+        "mktcap": 280379400000.0,
+        "profit_g": 34.23,
+        "rev_g": 3.966,
+        "roe": 16.7,
+        "eps": 1.76,
+        "trend20": 6.2454,
+        "fund_score": 54.9629,
+        "total": 63.4396
+      },
+      "industry": "煤炭开采"
+    }
+  ],
+  "picks_count": 10,
+  "codes": [
+    "603259",
+    "000792",
+    "002648",
+    "600150",
+    "300972",
+    "301261",
+    "002415",
+    "300428",
+    "603565",
+    "601225"
+  ],
+  "codes_hash": "4a2b0e80b3d6a371033f5131c720b3f6767003046a4ec93d49b2d29259d296bb",
+  "push_text": "🚦 开盘温控: 🟡（外围信号中性或数据不全（谨慎观察））\n   A50期指 -0.05% | 中国金龙 +2.03% | 离岸人民币 +0.00%\n   AI排雷: 未见明显利空。苏丹交火、古巴表态属外部地缘扰动，白酒价格六连阴偏行业负面，均不构成A股开盘明显利空。\n   情绪定调: 中性偏谨慎，外部地缘扰动与白酒走弱略压制情绪，整体无系统性利空。\n   > 外围与排雷仅供开盘防守参考，不构成投资建议\n\n💎 **质量选股 Top10** 12-27 09:23\n\n三重把关：业绩双增+ROE | 多头趋势(追高≤15%) | 行业分散(同行业最多2只)\n\n1. **药明康德**(603259) 154.50 -1.51% [医疗服务]\n   净利+61% 营收+39% ROE 22.4% | 20日涨0% 市值4689亿\n2. **盐湖股份**(000792) 23.57 -0.30% [农化制品]\n   净利+90% 营收+58% ROE 19.0% | 20日涨4% 市值1247亿\n3. **卫星化学**(002648) 25.79 -0.66% [化学制品]\n   净利+141% 营收+33% ROE 24.4% | 20日涨7% 市值869亿\n4. **中国船舶**(600150) 36.01 -0.74% [航海装备Ⅱ]\n   净利+130% 营收+22% ROE 9.0% | 20日涨2% 市值2710亿\n5. **万辰集团**(300972) 163.95 +3.42% [一般零售]\n   净利+115% 营收+52% ROE 76.1% | 20日涨13% 市值327亿\n6. **恒工精密**(301261) 86.66 -1.75% [通用设备]\n   净利+71% 营收+43% ROE 8.3% | 20日涨9% 市值91亿\n7. **海康威视**(002415) 36.76 +0.85% [计算机设备]\n   净利+39% 营收+13% ROE 15.0% | 20日涨7% 市值3369亿\n8. **立中集团**(300428) 20.91 -0.14% [汽车零部件]\n   净利+48% 营收+26% ROE 10.1% | 20日涨13% 市值143亿\n9. **中谷物流**(603565) 12.96 +1.25% [航运港口]\n   净利+37% 营收+6% ROE 17.3% | 20日涨6% 市值272亿\n10. **陕西煤业**(601225) 28.92 +0.84% [煤炭开采]\n   净利+34% 营收+4% ROE 16.7% | 20日涨6% 市值2804亿\n\n**📋 自选股表现**\n🟢 中远海控 -0.27%\n\n> ⚠️ 质量筛选仅供参考，不构成投资建议",
+  "push_text_hash": "3d109d5b94cf0db1858a1d72b2c4dc141eb0731278a086bb6c6022ffbaf9206a",
+  "persisted_at": "2026-12-27 09:23:36",
+  "immutable": true
+}
