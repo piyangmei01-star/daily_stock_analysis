@@ -1,0 +1,61 @@
+{
+  "schema": "v2_db_rows/1",
+  "run_date": "2026-12-28",
+  "task": "quality",
+  "run_id": "quality_20261228_092249490432_5300ae",
+  "exported_at": "2026-12-28 09:22:53",
+  "tables": {
+    "screening_runs": [
+      {
+        "run_id": "quality_20261228_092249490432_5300ae",
+        "task": "quality",
+        "run_date": "2026-12-28",
+        "run_time_bj": "2026-12-28 09:22:49",
+        "model_version": "v2.0-stage1",
+        "status": "success",
+        "universe_count": 0,
+        "pass1": 0,
+        "pass2": 0,
+        "pass3": 0,
+        "market_env_json": "{\"captured_at\": \"2026-12-28 09:21:43\", \"hs300_price\": 3902.84, \"hs300_pct\": 0.0, \"sh_index_price\": 3557.74, \"sh_index_pct\": 0.0, \"kline_integrity\": {\"ok\": 0, \"total\": 0, \"rate\": 0.0, \"sources\": {}, \"adjustments\": {}}}",
+        "data_updated_at": "2026-12-28 09:22:49",
+        "error_msg": null,
+        "created_at": "2026-12-28 09:22:49"
+      }
+    ],
+    "picks": [],
+    "candidates": [],
+    "ai_reports": [],
+    "alert_checks": [],
+    "alert_events": [],
+    "run_logs": [
+      {
+        "id": 602,
+        "run_date": "2026-12-28",
+        "time_bj": "2026-12-28 09:22:25",
+        "task": "quality",
+        "level": "INFO",
+        "message": "行情快照 source=sina_market_center rows=5224 total=5224 data_date=2026-12-25 basis=prev_close date_source=calendar_inferred fetched_at=2026-12-28 09:22:24 price_basis=unadjusted",
+        "created_at": "2026-12-28 09:22:25"
+      },
+      {
+        "id": 603,
+        "run_date": "2026-12-28",
+        "time_bj": "2026-12-28 09:22:49",
+        "task": "quality",
+        "level": "INFO",
+        "message": "日K完整性 ok=0/0 成功率=0.0% 来源={} 复权口径={}",
+        "created_at": "2026-12-28 09:22:49"
+      },
+      {
+        "id": 604,
+        "run_date": "2026-12-28",
+        "time_bj": "2026-12-28 09:22:53",
+        "task": "quality",
+        "level": "INFO",
+        "message": "今日无同时满足业绩+趋势的候选；空名单已归档 run_quality_20261228_092249490432_5300ae.json",
+        "created_at": "2026-12-28 09:22:53"
+      }
+    ]
+  }
+}
