@@ -251,10 +251,10 @@ def main():
     df["has_theme"] = df["theme_count"] > 0
     df["date"] = meta["data_date"]
 
-    base = _fmt(df)
-    theme = (base[base["has_theme"]]
-             .sort_values(["theme_count", "market_cap"], ascending=[False, True])
-             .reset_index(drop=True))
+    base = (_fmt(df)
+            .sort_values(["theme_count", "market_cap"], ascending=[False, True])
+            .reset_index(drop=True))
+    theme = base[base["has_theme"]].reset_index(drop=True)
     counts["题材池(>=1题材标签)"] = len(theme)
 
     dtag = meta["data_date"].replace("-", "")
