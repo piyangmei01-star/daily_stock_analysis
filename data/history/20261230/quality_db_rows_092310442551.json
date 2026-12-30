@@ -1,0 +1,61 @@
+{
+  "schema": "v2_db_rows/1",
+  "run_date": "2026-12-30",
+  "task": "quality",
+  "run_id": "quality_20261230_092306156906_ea1f9d",
+  "exported_at": "2026-12-30 09:23:10",
+  "tables": {
+    "screening_runs": [
+      {
+        "run_id": "quality_20261230_092306156906_ea1f9d",
+        "task": "quality",
+        "run_date": "2026-12-30",
+        "run_time_bj": "2026-12-30 09:23:06",
+        "model_version": "v2.0-stage1",
+        "status": "success",
+        "universe_count": 0,
+        "pass1": 0,
+        "pass2": 0,
+        "pass3": 0,
+        "market_env_json": "{\"captured_at\": \"2026-12-30 09:21:48\", \"hs300_price\": 3912.01, \"hs300_pct\": 0.0, \"sh_index_price\": 3562.46, \"sh_index_pct\": 0.0, \"kline_integrity\": {\"ok\": 0, \"total\": 0, \"rate\": 0.0, \"sources\": {}, \"adjustments\": {}}}",
+        "data_updated_at": "2026-12-30 09:23:06",
+        "error_msg": null,
+        "created_at": "2026-12-30 09:23:06"
+      }
+    ],
+    "picks": [],
+    "candidates": [],
+    "ai_reports": [],
+    "alert_checks": [],
+    "alert_events": [],
+    "run_logs": [
+      {
+        "id": 614,
+        "run_date": "2026-12-30",
+        "time_bj": "2026-12-30 09:22:37",
+        "task": "quality",
+        "level": "INFO",
+        "message": "行情快照 source=sina_market_center rows=5224 total=5224 data_date=2026-12-29 basis=prev_close date_source=calendar_inferred fetched_at=2026-12-30 09:22:37 price_basis=unadjusted",
+        "created_at": "2026-12-30 09:22:37"
+      },
+      {
+        "id": 615,
+        "run_date": "2026-12-30",
+        "time_bj": "2026-12-30 09:23:06",
+        "task": "quality",
+        "level": "INFO",
+        "message": "日K完整性 ok=0/0 成功率=0.0% 来源={} 复权口径={}",
+        "created_at": "2026-12-30 09:23:06"
+      },
+      {
+        "id": 616,
+        "run_date": "2026-12-30",
+        "time_bj": "2026-12-30 09:23:10",
+        "task": "quality",
+        "level": "INFO",
+        "message": "今日无同时满足业绩+趋势的候选；空名单已归档 run_quality_20261230_092306156906_ea1f9d.json",
+        "created_at": "2026-12-30 09:23:10"
+      }
+    ]
+  }
+}
